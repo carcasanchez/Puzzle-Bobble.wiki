@@ -1,1 +1,7 @@
-##Mood, Sprites and concept art
+#A bubbling fantasy
+![](http://vignette4.wikia.nocookie.net/bubblebobble/images/7/7c/Puzzle-bobble-universe-arte-009.jpg/revision/latest?cb=20121216162109)
+
+ The greatest atractive of the graphics of Puzzle Bobble are the main characters: the little dinosaurs that have become one of the immediate references to the world of videogames. These little and cute characters have appeared in the series since its inception in Bubble Bobble. 
+
+ Despite the addition of a bigger world and more characters, the original still remains as the more recognizable.
+
