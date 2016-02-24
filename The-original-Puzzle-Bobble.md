@@ -6,4 +6,3 @@ The score for each level depends on how quickly it has exceeded the level that p
 Tetris was the best known example of fast logic based game.
 
 
-kkkkkkkkkkkkkkkkkkkkk
