@@ -1,1 +1,1 @@
-#Dedcription and History of the game
+#Description and History of the game
