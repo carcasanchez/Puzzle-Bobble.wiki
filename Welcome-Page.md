@@ -1,5 +1,5 @@
 ##PUZZLE BOBBLE TRIBUTE
->We're going to create a tribute of this awesome game.
+>We're going to create a tribute of this game.
 
 Puzzle Bobble , known as Bust-a-Move in North America, is an arcade videogame published by Taito in 1994.
 
