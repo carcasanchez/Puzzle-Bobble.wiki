@@ -7,3 +7,13 @@
 
 The game use these little reptilians to create a distended and familiar atmosphere. The use of spherical shapes as the main icon makes the game suitable for all audiences, and the adorable look causes sympathy to the player.
 
+
+###The sprites
+
+We use the original arcade version sprites for our tribute:
+(in progress)
+
+###Level analysis
+
+
+
