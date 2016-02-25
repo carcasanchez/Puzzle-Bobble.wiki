@@ -7,5 +7,33 @@ UI
 
 ##Level analysis (1-20)
 
+Pop bubbles of the same color: each bubble is worth 10 points.
+Drop bubbles: the first bubble is 20, and each additional bubble scores double.
+Thus: bubbles dropped score
+1 20
+2 40
+3 80
+4 160
+5 320
+6 640
+7 1280
+8 2560
+9 5120
+10 10240
+11 20480
+12 40960
+13 81920
+14 163840
+15 327680
+16 655360
+17 or more 1310720
 
+Bonus points : are awarded based on how fast you completed the stage.
 
+Time you completed points awarded
+0-5 sec. 50,000
+6 sec. 49,160
+7 sec. 48,320
+8 sec. 47,480
+9 sec. 46,640
+10 sec. 45,800
