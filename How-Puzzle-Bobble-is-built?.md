@@ -37,3 +37,6 @@ Time you completed points awarded
 - 8 sec. 47,480
 - 9 sec. 46,640
 - 10 sec. 45,800
+- ...
+- 64 sec. 440
+- 65+ seconds or greater NO BONUS
