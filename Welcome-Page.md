@@ -11,22 +11,27 @@ Its characteristic colorful style, animations, sounds, its simple mechanics, the
 ##THE STAFF
 
 ###Francisco Ruiz Giménez
-Rol: Code
-Github account: https://github.com/ValencianoFran
+**Rol:**  Code
+
+**Github account:** https://github.com/ValencianoFran
 
 
 ###Carlos Cabreira Sánchez 
-Rol: Management
-Github account: https://github.com/carcasanchez
+**Rol:**  Management
+
+**Github account:** https://github.com/carcasanchez
 
 ###Marc Latorre Freixes
-Rol: Code
+**Rol:** Code
+
 Github account: https://github.com/marclafr
 
 ###Andreu Rojas Barrera 
-Rol: QA
-Github account: https://github.com/Jergar92
+**Rol:**  QA
+
+**Github account:** https://github.com/Jergar92
 
 ###Jordi Oña Rufí Art: Art/Design
-Rol: Art/Design
-Github account: https://github.com/jordior97
+**Rol:** Art/Design
+
+**Github account:** https://github.com/jordior97
