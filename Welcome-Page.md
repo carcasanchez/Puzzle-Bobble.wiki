@@ -10,23 +10,23 @@ Its characteristic colorful style, animations, sounds, its simple mechanics, the
 
 ##THE STAFF
 
-Francisco Ruiz Giménez
+###Francisco Ruiz Giménez
 Rol: Code
 Github account: https://github.com/ValencianoFran
 
 
-Carlos Cabreira Sánchez 
+###Carlos Cabreira Sánchez 
 Rol: Management
 Github account: https://github.com/carcasanchez
 
-Marc Latorre Freixes
+###Marc Latorre Freixes
 Rol: Code
 Github account: https://github.com/marclafr
 
-Andreu Rojas Barrera 
+###Andreu Rojas Barrera 
 Rol: QA
 Github account: https://github.com/Jergar92
 
-Jordi Oña Rufí Art: Art/Design
+###Jordi Oña Rufí Art: Art/Design
 Rol: Art/Design
 Github account: https://github.com/jordior97
