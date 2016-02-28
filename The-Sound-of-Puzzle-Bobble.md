@@ -1,6 +1,6 @@
-##Music and FX
+#Music and FX
 
-#Music
+##Music
 // PENDIENTE DE TRADUCCION 
 // NO ACABADO
 Puzzle Bobble tiene una característica música arcade muy pegadiza, con lo que consigue una mejor inmersión del jugador en el videojuego. Suenan sonidos agudos que suponemos, simulan gruñidos de los dinosaurios y esto aporta un toque distintivo.
