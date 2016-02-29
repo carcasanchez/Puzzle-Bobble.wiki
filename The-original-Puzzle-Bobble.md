@@ -1,5 +1,5 @@
 ##  Genre
-Puzzle Bobble is a fast logic based game where the player has a limited time and limited actions to exceed the level at which it faces.
+Puzzle Bobble is a fast logic based game where the player has a limited time and actions to exceed the level at which it faces.
 
 The score for each level depends on how quickly it has exceeded the level that player.
 
@@ -7,7 +7,7 @@ Tetris was the best known example of fast logic based game.
 
 ## History
 
-A game created by Taito Corporation, for one or two players they must aim and shoot colored balls at other balls placed on stage, the player need to join three or more balls of the same color for make the balls disappears. The level ends when all balls disappear from the stage.
+A game created by Taito Corporation, for one or two players they must aim and shoot colored balls at other balls placed on stage, the player need to join three or more balls of the same color for make the balls disappears. The level ends when all balls have disappeared from the stage.
 
 The main people who worked in it are the following:
 - Game designer: Seiichi Nakakuki
