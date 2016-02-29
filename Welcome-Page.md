@@ -10,6 +10,7 @@ Its characteristic colorful style, animations, sounds, its simple mechanics, the
 
 ##THE STAFF
 ![](http://nick-intl.mtvnimages.com/uri/mgid:file:gsp:scenic:/international/nickelodeon.com.au/images/shows/power-rangers/property-header/property-header-power-rangers-samurai-480x270.png?height=0&width=480&matte=true&crop=false)
+
 (Here goes a picture of the team)
 
 ###[Francisco Ruíz Giménez](https://github.com/ValencianoFran)
