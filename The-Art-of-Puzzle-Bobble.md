@@ -17,7 +17,7 @@ We use the original arcade version sprites for our tribute:
 
 Level 1
 
-![](http://postimg.org/image/sc4gsvm0z/)
+![](http://s16.postimg.org/lmx8jpt85/0000.png)
 
 Level 2
 
