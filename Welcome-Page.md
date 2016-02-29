@@ -6,7 +6,7 @@ It's a simple puzzle game inspired in the popular arcade game Bubble Bobble, pub
 
 Its characteristic colorful style, animations, sounds, its simple mechanics, the diversity of its levels, and, of course, the entertainment offered to players, made Puzzle Bubble a great success in the industry, causing up to 31 sequels.
 
-![](http://www.arcade-museum.com/images/118/1181242154160.png)
+![](https://i.ytimg.com/vi/k0rLMeoGcJk/maxresdefault.jpg)
 
 ##THE STAFF
 
