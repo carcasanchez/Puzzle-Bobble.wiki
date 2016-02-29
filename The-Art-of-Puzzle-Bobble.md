@@ -15,5 +15,25 @@ We use the original arcade version sprites for our tribute:
 
 ###Level analysis
 
+Level 1
+
+![](https://www.dropbox.com/s/mflsqhjp2idj1zu/0000.png?dl=0)
+
+Level 2
+
+![](https://www.dropbox.com/s/kag3xc2x5payr0q/0001.png?dl=0)
+
+Level 3
+
+![](https://www.dropbox.com/s/qymx9gjesvc7lsp/0002.png?dl=0)
+
+Level 4
+
+![](https://www.dropbox.com/s/9h4puiw69hpxkvh/0003.png?dl=0)
+
+Level 5
+
+![](https://www.dropbox.com/s/y7m8hvqxcvyh38f/0004.png?dl=0)
+
 
 
