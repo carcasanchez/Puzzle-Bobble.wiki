@@ -13,22 +13,27 @@ Its characteristic colorful style, animations, sounds, its simple mechanics, the
 
 (Here goes a picture of the team)
 
-###[Francisco Ruíz Giménez](https://github.com/ValencianoFran)
-**Coder**
+[**Francisco Ruíz Giménez:**](https://github.com/ValencianoFran)
+Coder
 
 
-###[Carlos Cabreira Sánchez](https://github.com/carcasanchez)
-**Management responsable**
+[**Carlos Cabreira Sánchez:**](https://github.com/carcasanchez)
+Management responsable
 
 
-###[Marc Latorre Freixes](https://github.com/marclafr)
-**Coder**
+[**Marc Latorre Freixes:**](https://github.com/marclafr)
+Coder
 
 
-###[Andreu Rojas Barrera](https://github.com/Jergar92) 
-**QA**
+[**Andreu Rojas Barrera:**](https://github.com/Jergar92) 
+QA
 
 
-###[Jordi Oña Rufí](https://github.com/jordior97)
-**Game designer**
+[**Jordi Oña Rufí:**](https://github.com/jordior97)
+Game designer
 
+##INDEX
+1. [The Original Puzzle Bobble](https://github.com/carcasanchez/Puzzle-Bobble/wiki/The-original-Puzzle-Bobble)
+2. [How Puzzle Bobble is Built](https://github.com/carcasanchez/Puzzle-Bobble/wiki/How-Puzzle-Bobble-is-built%3F)
+3. [The Art of Puzzle Bobble](https://github.com/carcasanchez/Puzzle-Bobble/wiki/The-Art-of-Puzzle-Bobble)
+4. [The Sound of Puzzle Bobble](https://github.com/carcasanchez/Puzzle-Bobble/wiki/The-Sound-of-Puzzle-Bobble)
