@@ -21,18 +21,17 @@ Level 1
 
 Level 2
 
-![](http://postimg.org/image/ov703nccj/)
+![](http://s17.postimg.org/ucd02t3n3/0001.png)
 
 Level 3
 
-![](https://www.dropbox.com/s/qymx9gjesvc7lsp/0002.png?dl=0)
+![](http://s17.postimg.org/vtyged8dr/0002.png)
 
 Level 4
 
-![](https://www.dropbox.com/s/9h4puiw69hpxkvh/0003.png?dl=0)
+![](http://s17.postimg.org/3xsro2zsf/0003.png)
 
 Level 5
 
-![](https://www.dropbox.com/s/y7m8hvqxcvyh38f/0004.png?dl=0)
-
+![](http://s17.postimg.org/w5fwr4otr/0004.png)
 
