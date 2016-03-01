@@ -43,7 +43,7 @@ Puzzle Bobble has at least two hundred levels. Due to the limited resources of o
 
 
 
-###
+###Maj que hacer
 Pop bubbles of the same color: each bubble is worth 10 points.
 Drop bubbles: the first bubble is 20, and each additional bubble scores double.
 Thus: bubbles dropped score
