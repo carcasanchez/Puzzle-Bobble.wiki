@@ -36,6 +36,6 @@ Its characteristic colorful style, animations, sounds, its simple mechanics, the
 
 ##INDEX
 1. [The Original Puzzle Bobble](https://github.com/carcasanchez/Puzzle-Bobble/wiki/The-original-Puzzle-Bobble)
-2. [How Puzzle Bobble is Built](https://github.com/carcasanchez/Puzzle-Bobble/wiki/How-Puzzle-Bobble-is-built%3F)
+2. [How Puzzle Bobble is Built?](https://github.com/carcasanchez/Puzzle-Bobble/wiki/How-Puzzle-Bobble-is-built%3F)
 3. [The Art of Puzzle Bobble](https://github.com/carcasanchez/Puzzle-Bobble/wiki/The-Art-of-Puzzle-Bobble)
 4. [The Sound of Puzzle Bobble](https://github.com/carcasanchez/Puzzle-Bobble/wiki/The-Sound-of-Puzzle-Bobble)
