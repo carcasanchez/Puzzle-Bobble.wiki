@@ -1,35 +1,32 @@
 ##Basic information
 Narrative 
 
-Rules and gameplay
-### Gameplay mecanics
 
-For the player can advance the game must make combinations of 3 or more spheres of the same color to make these disappear.
+### Gameplay mechanics
 
-Spheres level: Depending on the level spheres are placed at the top of the screen that the player must destroy with their spheres
+The player must make combinations of 3 or more spheres of the same color to make these disappear. When all the bubbles are eliminated, the level is finished and the next starts.
 
-Spheres Player: These spheres are used by the player to complete the game, fired from the firing mechanism, once shot they can bounce off the walls of the level until hit a sphere, if when hitting that sphere complies with conditions to disappear get points, otherwise the sphere stay there until the player can eliminate another shot.
+The spheres are placed at the top of the screen. The player must destroy them shooting his or her own spheres. Once shot,  they can bounce off the walls of the level until they hit another bubbl. If the sphere collides with at least other two of the same color, they will disappear. Otherwise, the sphere will stay there until the player eliminates it.
 
-Spheres hanging: If the player manages to eliminate a combination of spheres having other spheres connected to her only, these spheres will fall because they have no wall or other spheres where hold
+If the player manages to eliminate a combination of spheres having other spheres connected only to them, these spheres will fall, and the player will get extra points. Spheres connected only to lateral walls will fall too.
 
-Wall: A wall pushes the spheres from top to bottom, this happens after making a number of shots (6-11 shots are around), the game warns you that this will happen shaking the screen when at least 3 shots the screen shakes, once the wall down a cell the counter to happen again starts again and the screen stops shaking.
+The danger zone is the the bottom part of the screen, where the firing mechanism is, divided from the rest of the level with a line. If the spheres get into this area, the player loses the game.
 
-Time Limit: The player has 10 seconds to make a shot, if at that time has not been able to decide, the sphere is automatically triggered to where this pointing the player at the time, the game warns you when left 5 seconds with an animation.
+The roof will eventually descends when the player reaches a number of shoots, making the game zone smaller, and approaching the bobbles to the danger zone. The number of shoots you can do until the roof goes down depends on the distance of the danger zone from the nearest bubble, not the level or time: as closer the bubble is, fewer shoots you can do until the roof descends. That number varies between nine and five.
 
-###  Player mecanics
+The player has 10 seconds to make a shot. If at that time he or she has not been able to decide, the sphere is automatically triggered to where  the player were pointing at that moment. The game warns you when 5 seconds remain with an animation.
 
-This is the part that the player controls, is at the bottom of the screen, their essential elements are:
+###  Player controls
 
-Arrow: This mark us the direction of shooting, helps the player to direct the shot.
+The elements the player control are at the bottom of the screen.
 
-Central Sphere: This is the next sphere than shoot
+The Arrow: This marks the direction of the bubble shooted.
 
-lateral sphere: This is the sphere is shot after the central
+The Current Sphere: This is the next sphere the player will shoot.
 
-### Danger Zone
+The Coming Sphere: The player is able to see the next sphere he or she will must shoot after the current one.
 
-This is the line that divides the level, which is at the bottom next to the firing mechanism, if the spheres of the map get pass this area, the player loses the game.
-UI
+The player is only able to rotate the arrow at right and left, and shoot the current bubble.
 
 ##Level analysis 
 
@@ -37,7 +34,7 @@ Due to the puzzle nature of this game, all levels are organizated in the same wa
 ![Example of a Puzzle Bobble level](http://s17.postimg.org/5s5m5tmsv/0009.png)
 Mechanically, the only thing that varies is the disposition of the bubbles: they change their distribution to make the gameplay harder each level. 
 
-The number of shoots you can do until the roof goes down depends on the distance of the danger zone from the nearest bubble, not the level or time: as closer the bubble is, fewer shoots you can do until the roof descends. That number varies between nine and five.
+
 
 Puzzle Bobble has at least two hundred levels. Due to the limited resources of our team, our tribute will reach only the first twenty levels, approximately.
 
