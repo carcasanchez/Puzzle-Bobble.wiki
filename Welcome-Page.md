@@ -13,6 +13,7 @@ Its characteristic colorful style, animations, sounds, its simple mechanics, the
 >We are a team full of very different personalities with unique features, and we are ready to face this challenge in the best way possible. Thanks to these differences, each of us can contribute our personal touch, covering our weaknesses and giving a greater wealth to the final result
 
 
+
 [**Francisco Ruíz Giménez:**](https://github.com/ValencianoFran) Coder
 
 ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/FOTOS/FranC.jpg)
