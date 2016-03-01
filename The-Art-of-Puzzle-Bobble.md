@@ -11,9 +11,15 @@ The game use these little reptilians to create a distended and familiar atmosphe
 ###The sprites
 
 We use the original arcade version sprites for our tribute:
-(in progress)
 
-###Level analysis
+![](http://www.spriters-resource.com/resources/sheets/13/14029.png)
+
+###Level art
+
+This are the sprites of the first twenty levels, captured directly from an emulated version of the original arcade.
+
+All levels are artistically similar: only the background and the bubbles disposition varies from one to other.
+
 
 Level 1
 
