@@ -2,7 +2,33 @@
 Narrative 
 
 Rules and gameplay
+## Gameplay mecanics
 
+For the player can advance the game must make combinations of 3 or more spheres of the same color to make these disappear.
+
+Spheres level: Depending on the level spheres are placed at the top of the screen that the player must destroy with their spheres
+
+Spheres Player: These spheres are used by the player to complete the game, fired from the firing mechanism, once shot they can bounce off the walls of the level until hit a sphere, if when hitting that sphere complies with conditions to disappear get points, otherwise the sphere stay there until the player can eliminate another shot.
+
+Spheres hanging: If the player manages to eliminate a combination of spheres having other spheres connected to her only, these spheres will fall because they have no wall or other spheres where hold
+
+Wall: A wall pushes the spheres from top to bottom, this happens after making a number of shots (6-11 shots are around), the game warns you that this will happen shaking the screen when at least 3 shots the screen shakes, once the wall down a cell the counter to happen again starts again and the screen stops shaking.
+
+Time Limit: The player has 10 seconds to make a shot, if at that time has not been able to decide, the sphere is automatically triggered to where this pointing the player at the time, the game warns you when left 5 seconds with an animation.
+
+Player mecanics
+
+This is the part that the player controls, is at the bottom of the screen, their essential elements are:
+
+Arrow: This mark us the direction of shooting, helps the player to direct the shot.
+
+Central Sphere: This is the next sphere than shoot
+
+lateral sphere: This is the sphere is shot after the central
+
+## Danger Zone
+
+This is the line that divides the level, which is at the bottom next to the firing mechanism, if the spheres of the map get pass this area, the player loses the game.
 UI
 
 ##Level analysis 
