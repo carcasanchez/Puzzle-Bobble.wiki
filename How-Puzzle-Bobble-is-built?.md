@@ -5,8 +5,19 @@ Rules and gameplay
 
 UI
 
-##Level analysis (1-20)
+##Level analysis 
 
+Due to the puzzle nature of this game, all levels are organizated in the same way: a colorful background that changes every three levels; a delimited space, where bubbles are distributed at the top; and the dinosaurs and the bubble-shooter, at the bottom.
+
+Mechanically, the only thing that varies is the disposition of the bubbles: they change their distribution to make the gameplay harder each level. 
+
+The number of shoots you can do until the roof goes down depends on the distance of the game-over line from the nearest bubble, not the level or time: as closer the bubble is, fewer shoots you can do until the roof descends. That number varies between nine and five.
+
+Puzzle Bobble has at least two hundred levels. Due to the limited resources of our team, our tribute will reach only the first twenty levels, approximately.
+
+
+
+###
 Pop bubbles of the same color: each bubble is worth 10 points.
 Drop bubbles: the first bubble is 20, and each additional bubble scores double.
 Thus: bubbles dropped score
