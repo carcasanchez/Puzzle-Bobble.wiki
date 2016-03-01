@@ -30,7 +30,7 @@ The player is only able to rotate the arrow at right and left, and shoot the cur
 
 ##Level analysis 
 
-Due to the puzzle nature of this game, all levels are organizated in the same way: a background that changes every three levels; a delimited space, where bubbles are distributed at the top; and the dinosaurs, the danger zone, and the bubble-shooter, at the bottom.
+Due to the puzzle nature of this game, all levels are organizated in the same way: a background that changes every three levels; a delimited space, where bubbles are distributed at the top; and the dinosaurs, the danger zone, and the bubble-shooter, at the bottom. The player score is at the upper-left corner.
 ![Example of a Puzzle Bobble level](http://s17.postimg.org/5s5m5tmsv/0009.png)
 Mechanically, the only thing that varies is the disposition of the bubbles: they change their distribution to make the gameplay harder each level. 
 
