@@ -1,13 +1,15 @@
 ##  Genre
-Puzzle Bobble is a fast logic based game where the player has a limited time and actions to exceed the level at which it faces.
+Puzzle Bobble is a fast logic based game where the player has a limited time and actions to complete the level at which it faces.
 
-The score for each level depends on how quickly it has exceeded the level that player.
+The score for each level depends on how quickly the level is completed.
 
 Tetris was the best known example of fast logic based game.
 
 ## History
 
-A game created by Taito Corporation, for one or two players, they must aim and shoot colored balls at other balls placed on stage, the player need to join three or more balls of the same color for make the balls disappears. The level ends when all balls have disappeared from the stage.
+Puzzle Bobble was an arcade game created by Taito Corporation, inspired in a previous game of the same company, Bubble Bobble. 
+
+Trivia: If you look closely at the bubbles, you will notice that the enemies from "Bubble Bobble" are trapped inside; a different enemy for each different coloured bubble.
 
 The main people who worked in it are the following:
 - Game designer: Seiichi Nakakuki
@@ -27,7 +29,7 @@ The game, also known as Bust-a-Move, was released in June 1994.
 
 His name comes from Bub and Bob, those are the ones who manage the cannon balls.
 
-If you look closely at the bubbles, you will notice that the enemies from "Bubble Bobble" are trapped inside; a different enemy for each different coloured bubble.
+
 
 ![Puzzle Bubble enemies name list](http://s7.postimg.org/wz6mft0qz/Captura.jpg)
 
