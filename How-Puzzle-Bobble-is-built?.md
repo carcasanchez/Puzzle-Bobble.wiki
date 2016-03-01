@@ -1,5 +1,9 @@
-##Basic information
-Narrative 
+##Narrative 
+
+![Puzzle Bubble enemies name list](http://s7.postimg.org/wz6mft0qz/Captura.jpg)
+
+If you look closely at the bubbles, you will notice that the enemies from "Bubble Bobble" are trapped inside; a different enemy for each different coloured bubble.
+
 
 
 ### Gameplay mechanics
