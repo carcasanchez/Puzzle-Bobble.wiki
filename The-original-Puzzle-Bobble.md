@@ -7,9 +7,8 @@ Tetris was the best known example of fast logic based game.
 
 ## History
 
-Puzzle Bobble was an arcade game created by Taito Corporation, inspired in a previous game of the same company, Bubble Bobble. 
-
-Trivia: If you look closely at the bubbles, you will notice that the enemies from "Bubble Bobble" are trapped inside; a different enemy for each different coloured bubble.
+Puzzle Bobble was an arcade game created by Taito Corporation, inspired in a previous game of the same company, Bubble Bobble. The game, also known as Bust-a-Move, was released in June 1994.
+His name comes from Bub and Bob, those are the ones who manage the cannon balls.
 
 The main people who worked in it are the following:
 - Game designer: Seiichi Nakakuki
@@ -25,11 +24,7 @@ The main people who worked in it are the following:
 - Designers : Hiroyasu Nagai, T. Yoshiba, M. Osaka, Nobuaki Kuroki, Y. Onogi
 - Supervisors : Masaki Yagi, T. Saito, G Rox, H. Kato, K. Tajima
 
-The game, also known as Bust-a-Move, was released in June 1994.
-
-His name comes from Bub and Bob, those are the ones who manage the cannon balls.
-
-
-
 ![Puzzle Bubble enemies name list](http://s7.postimg.org/wz6mft0qz/Captura.jpg)
+
+Trivia: If you look closely at the bubbles, you will notice that the enemies from "Bubble Bobble" are trapped inside; a different enemy for each different coloured bubble.
 
