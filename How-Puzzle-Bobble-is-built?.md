@@ -2,7 +2,7 @@
 Narrative 
 
 Rules and gameplay
-## Gameplay mecanics
+### Gameplay mecanics
 
 For the player can advance the game must make combinations of 3 or more spheres of the same color to make these disappear.
 
@@ -16,7 +16,7 @@ Wall: A wall pushes the spheres from top to bottom, this happens after making a 
 
 Time Limit: The player has 10 seconds to make a shot, if at that time has not been able to decide, the sphere is automatically triggered to where this pointing the player at the time, the game warns you when left 5 seconds with an animation.
 
-# Player mecanics
+###  Player mecanics
 
 This is the part that the player controls, is at the bottom of the screen, their essential elements are:
 
@@ -26,7 +26,7 @@ Central Sphere: This is the next sphere than shoot
 
 lateral sphere: This is the sphere is shot after the central
 
-## Danger Zone
+### Danger Zone
 
 This is the line that divides the level, which is at the bottom next to the firing mechanism, if the spheres of the map get pass this area, the player loses the game.
 UI
