@@ -7,8 +7,8 @@ UI
 
 ##Level analysis 
 
-Due to the puzzle nature of this game, all levels are organizated in the same way: a colorful background that changes every three levels; a delimited space, where bubbles are distributed at the top; and the dinosaurs, the game-over line, and the bubble-shooter, at the bottom.
-![Example of Puzzle Bobble level](http://s17.postimg.org/5s5m5tmsv/0009.png)
+Due to the puzzle nature of this game, all levels are organizated in the same way: a background that changes every three levels; a delimited space, where bubbles are distributed at the top; and the dinosaurs, the game-over line, and the bubble-shooter, at the bottom.
+![Example of a Puzzle Bobble level](http://s17.postimg.org/5s5m5tmsv/0009.png)
 Mechanically, the only thing that varies is the disposition of the bubbles: they change their distribution to make the gameplay harder each level. 
 
 The number of shoots you can do until the roof goes down depends on the distance of the game-over line from the nearest bubble, not the level or time: as closer the bubble is, fewer shoots you can do until the roof descends. That number varies between nine and five.
