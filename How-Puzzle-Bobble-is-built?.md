@@ -13,7 +13,7 @@ The player must match 3 or more spheres of the same color to make them disappear
 The spheres are placed at the top of the screen. The player must destroy them shooting his or her own spheres. Once shot,  they can bounce off the walls of the level until they hit another bubble. If the sphere collides with at least other two of the same color, they will disappear. Otherwise, the sphere will stay there until the player eliminates it.
 
 If the player manages to eliminate a combination of spheres having other spheres connected only to them, these spheres will fall, and the player will get extra points. Spheres connected only to lateral walls will fall too.
-
+http://s22.postimg.org/hfe9bx6f5/Caida.jpg
 The danger zone is the the bottom part of the screen, where the firing mechanism is, divided from the rest of the level with a line. If the spheres get into this area, the player loses the game.
 
 The roof will eventually descends when the player reaches a number of shoots, making the game zone smaller, and approaching the bobbles to the danger zone. The number of shoots you can do until the roof goes down depends on the distance of the danger zone from the nearest bubble, not the level or time: as closer the bubble is, fewer shoots you can do until the roof descends. That number varies between nine and five.
