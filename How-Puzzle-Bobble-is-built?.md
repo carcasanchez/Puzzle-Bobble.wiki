@@ -17,7 +17,7 @@ If the player manages to eliminate a combination of spheres having other spheres
 The danger zone is the the bottom part of the screen, where the firing mechanism is, divided from the rest of the level with a line. If the spheres get into this area, the player loses the game.
 
 The roof will eventually descends when the player reaches a number of shoots, making the game zone smaller, and approaching the bobbles to the danger zone. The number of shoots you can do until the roof goes down depends on the distance of the danger zone from the nearest bubble, not the level or time: as closer the bubble is, fewer shoots you can do until the roof descends. That number varies between nine and five.
-
+![](http://s27.postimg.org/b2g57k12b/Pared.jpg)
 The player has 10 seconds to make a shot. If at that time he or she has not been able to decide, the sphere is automatically triggered to where  the player were pointing at that moment. The game warns you when 5 seconds remain with an animation.
 
 ###  Player controls
