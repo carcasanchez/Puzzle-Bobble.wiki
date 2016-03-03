@@ -11,9 +11,9 @@ Bub is the main playable character. He must shoot Bubbles out of a Bubble Cannon
 ![](http://vignette2.wikia.nocookie.net/bubble-bobble/images/1/11/11285-Bub_large.jpg/revision/latest?cb=20101004204719)
 
 
-Bob is playable in the Versus Mode of Bust-A-Move. He also appears in the ending of Puzzle Mode, after Bub defeats Grumple Grommit.
+Bob is playable in the Versus Mode.
 
-![](http://static.giantbomb.com/uploads/scale_small/0/31/11283-bob.jpg)
+![](http://vignette1.wikia.nocookie.net/bubblebobble/images/1/16/Bobarcade.png/revision/latest?cb=20121223034426)
 
 Also, we can find more characters:
 
