@@ -1,4 +1,31 @@
 ##Narrative 
+
+#Characters
+Narrative in puzzle bobble
+
+Puzzle bobble is a puzzle spin-off of the Bubble Bobble series so, it doesn’t have a “own” narrative. The narrative of the original game consists to rescue Bub and Bob’s  girlfriends from Cave of Monsters. After defeating Grumple Grommit, Bub and Bob return to their human forms and rescue both girls, along with their parents.
+
+We have two main characters, Bub and Bob.
+
+Bub is the main playable character. He must shoot Bubbles out of a Bubble Cannon in order to pop the bubbles at the top of the stage. Bub is the only playable character available to the player outside of vs mode.
+![](https://www.google.es/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwiv-K6qp6XLAhVD2hoKHegyD3UQjRwIBw&url=http%3A%2F%2Fsoft-bite.deviantart.com%2Fart%2FPuzzle-Bobble-Bust-A-Move-354075868&psig=AFQjCNHi8yhr_qhN0vc6699qgrzrfRvxTg&ust=1457121636647779)
+
+Bob is playable in the Versus Mode of Bust-A-Move. He also appears in the ending of Puzzle Mode, after Bub defeats Grumple Grommit.
+![](https://www.google.es/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwiYnqr-p6XLAhWDrRoKHdeDCqYQjRwIBw&url=http%3A%2F%2Fwww.giantbomb.com%2Fbob%2F3005-140%2F&bvm=bv.115339255,d.d2s&psig=AFQjCNEKcNLNKpLzFn4eS5ctiol6-tYujA&ust=1457121832854238)
+
+Also, we can find more characters:
+
+Bubble Buster appear inside the blue bubbles in the game.
+https://www.google.es/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwjU6sijqKXLAhUEVhoKHZJIC0gQjRwIBw&url=http%3A%2F%2Fbubblebobble.wikia.com%2Fwiki%2FBubble_Buster&bvm=bv.115339255,d.d2s&psig=AFQjCNFDKl3emDOrEsE32-15bkhVPe4CWA&ust=1457121911068235
+
+Hullaballoon appears inside a yellow bubble in the game.
+
+Coiley appear inside of the orange bubbles in the game.
+Incendo  appear inside the black bubbles in the game.
+Willy Whistle appear inside the green bubbles in the game.
+Super Socket appear inside the red bubbles in the game.
+Stoner appears inside the white bubbles.
+
 ![Puzzle Bubble enemies name list](http://s24.postimg.org/5pq3n6fl1/Captura.jpg)
 
 If you look closely at the bubbles, you will notice that the enemies from "Bubble Bobble" are trapped inside; a different enemy for each different coloured bubble.
