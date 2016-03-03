@@ -1,24 +1,26 @@
 #Music and FX
 
 We will tell apart music and sound effects.
-Puzzle Bobble has a very catchy music feature, which allows the player gets a better immersion in the game. Music and special effects all are intended to acclimate and therefore are not needed to play.
+Puzzle Bobble has a very catchy music feature, which allows the player gets a better immersion in the game. 
+
 
 ##Introduction
 
-When the game starts, It shows a cinematic in where the dinnosaurs begin to pop the bubbles with the same FX within the game. When just pop the bubbles, begins a short song that introduces us to the start menu.
+When the game starts, a cinematic is shown, in which the dinnosaurs begin to pop the bubbles with the same sound effects than within the game. When all bubbles are popped, begins a short song that introduces us to the tutorial.
 
-##Start Menu
+##Tutorial, score screen and starting the game
 
-In the start menu, there will be no sound except in the introduction video.
-When you introduce the coin, there will be a sound efect while you navegate for the player's menu and the music will begin to play.
+In the tutorial and the score screen, there will be no sound.
+When you introduce the coin, there will be a sound efect while you navegate through player's menu and the music will begin. 
 
 ##Levels
 
-When a level starts, the music starts playing fast during the first 3 seconds and then gets a normal pace, with the intention to excite the player at the beginning of each level. The music starts to increase his speed as bubbles begin to approach the warning area, with the intention of adding tension to the player and say indirectly that time is running out. The music is the same at all levels.
+When a level starts, the music starts playing fast during the first 3 seconds and then gets a normal pace, with the intention to excite the player at the beginning of each level. The music starts to increase his speed as bubbles begin to approach the danger zone, with the intention of adding tension to the player and say indirectly that time is running out. The music is the same at all levels.
 
-At the beginning level, dinosaurs say shrilly "Ready, GO!".
-There are special effects each time you shot bubbles and every time you join up 3 bubbles of the same color.
+At the beginning level, dinosaurs say shrilly "Ready, GO!". If you fail the level, they will say "Bye, bye!".
 
-When the player loses, the music stopped and starts playing a new track in a new menu to introduce another coin.
+Each time you shot bubbles and every time you join up 3 bubbles of the same color, a popping sound will be heared.
+
+When the player loses, the music stopped and starts playing a new track in the inster-coin menu. If the countdown ends, there will be played a characteristic game-over music.
 
 [In-Game Music](https://www.youtube.com/watch?v=dd3pgLRnYHc)
