@@ -77,3 +77,13 @@ Time you completed points awarded
 - ...
 - 64 sec. 440
 - 65+ seconds or greater NO BONUS
+
+##User Interface
+
+In this  section we are going to see the different title screens the game shows to the player and all the information it gives us when we are playing. Let's start:
+
+When we start the game, we can see an animated sequence that presents the title of the game. It introduces the main element we are going to interact with: balls, too many balls. Then, the bubble dragons Bob and Bub appear from the sides of the screen, eliminating all the espheres. 
+
+
+
+
