@@ -1,6 +1,5 @@
 ##Narrative 
 
-#Characters
 Narrative in puzzle bobble
 
 Puzzle bobble is a puzzle spin-off of the Bubble Bobble series so, it doesn’t have a “own” narrative. The narrative of the original game consists to rescue Bub and Bob’s  girlfriends from Cave of Monsters. After defeating Grumple Grommit, Bub and Bob return to their human forms and rescue both girls, along with their parents.
