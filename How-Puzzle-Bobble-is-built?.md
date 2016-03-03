@@ -7,8 +7,8 @@ Puzzle bobble is a puzzle spin-off of the Bubble Bobble series so, it doesn’t 
 
 We have two main characters, Bub and Bob.
 
-Bub is the main playable character. He must shoot Bubbles out of a Bubble Cannon in order to pop the bubbles at the top of the stage. Bub is the only playable character available to the player outside of vs mode.
-![](http://vignette2.wikia.nocookie.net/bubble-bobble/images/1/11/11285-Bub_large.jpg/revision/latest?cb=20101004204719)
+![](http://vignette2.wikia.nocookie.net/bubble-bobble/images/1/11/11285-Bub_large.jpg/revision/latest?cb=20101004204719)Bub is the main playable character. He must shoot Bubbles out of a Bubble Cannon in order to pop the bubbles at the top of the stage. Bub is the only playable character available to the player outside of vs mode.
+
 
 Bob is playable in the Versus Mode of Bust-A-Move. He also appears in the ending of Puzzle Mode, after Bub defeats Grumple Grommit.
 ![](https://www.google.es/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwiYnqr-p6XLAhWDrRoKHdeDCqYQjRwIBw&url=http%3A%2F%2Fwww.giantbomb.com%2Fbob%2F3005-140%2F&bvm=bv.115339255,d.d2s&psig=AFQjCNEKcNLNKpLzFn4eS5ctiol6-tYujA&ust=1457121832854238)
