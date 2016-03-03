@@ -80,14 +80,14 @@ Time you completed points awarded
 
 ##2 Players Mode
 There is also a multiplayer mode in Puzzle Bobble. The game mechanics are a little bit different if you are playing with a friend: 
-* There are no rounds.
+* There are no levels.
 * The screen is divided by two, so each player have his own game box.
 * The initial distribution of the balls are the same for both players.
 * When a player eliminates a huge amount of balls (4 or more) in one shot, some of them are transfered to the other   player's box.
 
 ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Screens/0019.png)
 
-It's a "best of three" mode, when a player wins two matches, the game ends and this player is considered the winner. We can see how much matches we have won at the bottom of the screen, between the game boxes. 
+It's a "best of three" mode, when a player wins two rounds, the game ends and this player is considered the winner of the match. We can see how much matches we have won and what is the round that we are playing at the bottom of the screen, between the game boxes. 
 
 ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Screens/0020.png) ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Screens/0023.png)
 
