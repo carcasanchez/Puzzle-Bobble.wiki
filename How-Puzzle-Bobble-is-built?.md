@@ -78,6 +78,15 @@ Time you completed points awarded
 - 64 sec. 440
 - 65+ seconds or greater NO BONUS
 
+##2 Players Mode
+There is also a multiplayer mode in Puzzle Bobble. The game mechanics are a little bit different if you are playing with a friend: 
+* There are no rounds.
+* The screen is divided by two, so each player have his own game box.
+* The initial distribution of the balls are the same for both players.
+* When a player eliminates a huge amount of balls (4 or more) in one shot, some of them are transfered to the other   player's box.
+* 
+
+
 ##User Interface
 
 In this  section we are going to see the different title screens the game shows to the player and all the information it gives us when we are playing. Let's start:
