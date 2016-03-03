@@ -1,13 +1,11 @@
 ##Narrative 
-
 ![Puzzle Bubble enemies name list](http://s24.postimg.org/5pq3n6fl1/Captura.jpg)
 
 If you look closely at the bubbles, you will notice that the enemies from "Bubble Bobble" are trapped inside; a different enemy for each different coloured bubble.
 
-
-
 ##Gameplay mechanics
 On the first level of the game and at the level that's try again after being defeated on the screen will be visible marks that show us where we shoot the sphere
+
 ![](http://s14.postimg.org/glgecfjvl/0003.png)
 
 The player must match 3 or more spheres of the same color to make them disappear. When all the bubbles  are eliminated, the level is finished and you can start the next one.
@@ -22,8 +20,7 @@ The roof will eventually descends when the player reaches a number of shoots, ma
 ![](http://s27.postimg.org/b2g57k12b/Pared.jpg)
 The player has 10 seconds to make a shot. If at that time he or she has not been able to decide, the sphere is automatically triggered to where  the player were pointing at that moment. The game warns you when 5 seconds remain with an animation.
 
-###  Player controls
-
+##Player controls
 The elements the player control are at the bottom of the screen.
 
 The Arrow: This marks the direction of the bubble shooted.
@@ -37,16 +34,16 @@ The player is only able to rotate the arrow at right and left, and shoot the cur
 ##Level analysis 
 
 Due to the puzzle nature of this game, all levels are organizated in the same way: a background that changes every three levels; a delimited space, where bubbles are distributed at the top; and the dinosaurs, the danger zone, and the bubble-shooter, at the bottom. The player score is at the upper-left corner.
+
 ![Example of a Puzzle Bobble level](http://s17.postimg.org/5s5m5tmsv/0009.png)
+
 Mechanically, the only thing that varies is the disposition of the bubbles: they change their distribution to make the gameplay harder each level. 
-
-
 
 Puzzle Bobble has at least two hundred levels. Due to the limited resources of our team, our tribute will reach only the first twenty levels, approximately.
 
 
 
-###Maj que hacer
+##Maj que hacer
 Pop bubbles of the same color: each bubble is worth 10 points.
 Drop bubbles: the first bubble is 20, and each additional bubble scores double.
 Thus: bubbles dropped score
