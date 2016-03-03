@@ -1,20 +1,25 @@
 #Music and FX
 
 ##Music
-// PENDIENTE DE TRADUCCION 
-// NO ACABADO
-Distinguiremos música y efectos de sonido.
-Puzzle Bobble tiene una música característica muy pegadiza, con lo que consigue una mejor inmersión del jugador en el videojuego. La música y todos los efectos especiales tienen la finalidad de ambientar y por lo tanto no son necesarios para jugar. 
+
+We will tell apart music and sound effects.
+Puzzle Bobble has a very catchy music feature, which allows the player gets a better immersion in the game. Music and special effects all are intended to acclimate and therefore are not needed to play.
+
+##Introduction
+
+When the game starts, It shows a cinematic in where the dinnosaurs begin to pop the bubbles with the same FX within the game. When just pop the bubbles, begins a short song that introduces us to the start menu.
 
 ##Start Menu
 
-En la pantalla de inicio no sonará ningún sonido, mientras // MIRAR EMULADOR
+In the start menu, there will be no sound except in the video examples.
 
 ##Niveles
 
-Cuando comienza un nivel, la música empieza a sonar. Ésta comienza a aumentar su velocidad a medida que las bolas están más cerca del suelo, con la intención de añadir tensión.
+Cuando comienza un nivel, la música comienza sonando rapida durante los primeros 3 segundos y despues coge un ritmo normal, con la intencion de excitar al jugador al comienzo de cada nivel. Ésta comienza a aumentar su velocidad a medida que las burbujas comienzan a aproximarse a la zona de peligo, con la intención de añadir tensión al jugador y decirle indirectamente que se le acaba el tiempo.
 
 Al comenzar el nivel, los dinosaurios dicen con voz aguda "Ready, GO!"
+
+Hay efectos especiales cada vez que se unen 3 burbujas y cada vez que se lanzan.
  
  Suenan sonidos agudos que suponemos, simulan gruñidos de los dinosaurios y esto aporta un toque distintivo.
 Además a medida que avanza el tiempo en un nivel, la música también aumenta su velocidad, con lo que consiguen informar al jugador de que se le acaba el tiempo.
