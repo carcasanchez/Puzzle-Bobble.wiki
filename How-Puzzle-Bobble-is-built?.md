@@ -7,7 +7,10 @@ If you look closely at the bubbles, you will notice that the enemies from "Bubbl
 
 
 ### Gameplay mechanics
+
+Both the first level of the game and the level that's try again after being defeated on the screen will be visible marks that show us where we shoot the sphere.
 ![](http://s14.postimg.org/glgecfjvl/0003.png)
+
 The player must match 3 or more spheres of the same color to make them disappear. When all the bubbles  are eliminated, the level is finished and you can start the next one.
 
 The spheres are placed at the top of the screen. The player must destroy them shooting his or her own spheres. Once shot,  they can bounce off the walls of the level until they hit another bubble. If the sphere collides with at least other two of the same color, they will disappear. Otherwise, the sphere will stay there until the player eliminates it.
