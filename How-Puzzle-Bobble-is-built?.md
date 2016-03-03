@@ -120,5 +120,11 @@ When we have introduced a coin, we have to select which mode we want to play.
 ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Screens/0002.png)
 
 
+We have selected the single player mode and the game starts. We can see our score on the top of the screen. The level we are currently playing is shown at the bottom, and at the left there is Bob saying us that we can press the 2P button to play the 2 players mode
+
+![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Screens/0000.png)  
+
+When we loose
+
 
 
