@@ -4,9 +4,9 @@
 If you look closely at the bubbles, you will notice that the enemies from "Bubble Bobble" are trapped inside; a different enemy for each different coloured bubble.
 
 ##Gameplay mechanics
-On the first level of the game and at the level that's try again after being defeated on the screen will be visible marks that show us where we shoot the sphere
 
-![](http://s14.postimg.org/glgecfjvl/0003.png)
+
+
 
 The player must match 3 or more spheres of the same color to make them disappear. When all the bubbles  are eliminated, the level is finished and you can start the next one.
 
@@ -19,6 +19,9 @@ The danger zone is the the bottom part of the screen, where the firing mechanism
 The roof will eventually descends when the player reaches a number of shoots, making the game zone smaller, and approaching the bobbles to the danger zone. The number of shoots you can do until the roof goes down depends on the distance of the danger zone from the nearest bubble, not the level or time: as closer the bubble is, fewer shoots you can do until the roof descends. That number varies between nine and five.
 ![](http://s27.postimg.org/b2g57k12b/Pared.jpg)
 The player has 10 seconds to make a shot. If at that time he or she has not been able to decide, the sphere is automatically triggered to where  the player were pointing at that moment. The game warns you when 5 seconds remain with an animation.
+
+In the first level of the game, and each time you repeat a level after being defeated, a guide line will appear on screen.
+![](http://s14.postimg.org/glgecfjvl/0003.png)
 
 ##Player controls
 The elements the player control are at the bottom of the screen.
