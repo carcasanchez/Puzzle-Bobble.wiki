@@ -21,6 +21,7 @@ The roof will eventually descends when the player reaches a number of shoots, ma
 The player has 10 seconds to make a shot. If at that time he or she has not been able to decide, the sphere is automatically triggered to where  the player were pointing at that moment. The game warns you when 5 seconds remain with an animation.
 
 In the first level of the game, and each time you repeat a level after being defeated, a guide line will appear on screen.
+
 ![](http://s14.postimg.org/glgecfjvl/0003.png)
 
 ##Player controls
