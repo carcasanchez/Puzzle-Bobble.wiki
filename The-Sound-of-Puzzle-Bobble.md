@@ -1,7 +1,5 @@
 #Music and FX
 
-##Music
-
 We will tell apart music and sound effects.
 Puzzle Bobble has a very catchy music feature, which allows the player gets a better immersion in the game. Music and special effects all are intended to acclimate and therefore are not needed to play.
 
