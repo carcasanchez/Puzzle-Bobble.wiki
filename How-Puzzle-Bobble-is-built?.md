@@ -119,7 +119,14 @@ We have selected the single player mode and the game starts. We can see our scor
 
 ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Screens/0000.png)  
 
+At the end of each level we can see the time we spent at it and the points we have earned.
+
+![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Screens/0026.png) 
+
 When we lose, we have to press the start button (if we have coins to use) or insert more coins to continue the game. If we have used all the coins or the time ends, the GAME OVER screen appears.
 
 ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Screens/0025.png)  ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Screens/0036.png)  ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Screens/0004.png)  
 
+After that, we can insert our name (only 3 letters) to register the score, and finally we can see a ranking with the best scores.
+
+![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Screens/0027.png)  ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Screens/0028.png) 
