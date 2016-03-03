@@ -13,16 +13,23 @@ Bub is the main playable character. He must shoot Bubbles out of a Bubble Cannon
 
 
 Bob is playable in the Versus Mode of Bust-A-Move. He also appears in the ending of Puzzle Mode, after Bub defeats Grumple Grommit.
-![](https://www.google.es/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwiYnqr-p6XLAhWDrRoKHdeDCqYQjRwIBw&url=http%3A%2F%2Fwww.giantbomb.com%2Fbob%2F3005-140%2F&bvm=bv.115339255,d.d2s&psig=AFQjCNEKcNLNKpLzFn4eS5ctiol6-tYujA&ust=1457121832854238)
+
+![](http://static.giantbomb.com/uploads/scale_small/0/31/11283-bob.jpg)
 
 Also, we can find more characters:
 
 Bubble Buster appear inside the blue bubbles in the game.
-https://www.google.es/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwjU6sijqKXLAhUEVhoKHZJIC0gQjRwIBw&url=http%3A%2F%2Fbubblebobble.wikia.com%2Fwiki%2FBubble_Buster&bvm=bv.115339255,d.d2s&psig=AFQjCNFDKl3emDOrEsE32-15bkhVPe4CWA&ust=1457121911068235
+
+![](http://vignette2.wikia.nocookie.net/bubblebobble/images/a/a5/Bubble_Buster_PBO.png/revision/latest?cb=20131210023322)
 
 Hullaballoon appears inside a yellow bubble in the game.
 
+![](http://vignette1.wikia.nocookie.net/bubblebobble/images/4/47/Hullaballoon_PBO.png/revision/latest?cb=20140519010208)
+
 Coiley appear inside of the orange bubbles in the game.
+
+![Coiley](http://vignette4.wikia.nocookie.net/bubblebobble/images/b/bf/Coiley_PBO.png/revision/latest?cb=20131210023531)
+
 Incendo  appear inside the black bubbles in the game.
 Willy Whistle appear inside the green bubbles in the game.
 Super Socket appear inside the red bubbles in the game.
