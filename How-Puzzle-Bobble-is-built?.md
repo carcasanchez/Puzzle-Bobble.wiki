@@ -44,9 +44,12 @@ Super Socket appear inside the red bubbles in the game.
 
 Stoner appears inside the white bubbles.
 
+![](http://vignette4.wikia.nocookie.net/bubblebobble/images/c/cb/StonerPBDS.png/revision/latest?cb=20150607040709)
+
+Here we can see a table with this characters and his name in japanese:
+
 ![Puzzle Bubble enemies name list](http://s24.postimg.org/5pq3n6fl1/Captura.jpg)
 
-If you look closely at the bubbles, you will notice that the enemies from "Bubble Bobble" are trapped inside; a different enemy for each different coloured bubble.
 
 ##Gameplay mechanics
 
