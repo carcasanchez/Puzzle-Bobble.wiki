@@ -115,8 +115,9 @@ If we are 10 seconds without pressing any button, the game will introduce a shor
 
 ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Screens/0030.png) ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Screens/0031.png) ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Screens/0032.png) ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Screens/0033.png) ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Screens/0034.png)
 
-When we have introduced a coin, we have to select which mode we want to play.
+When we have introduced a coin, we have to press 1P or 2P button and select which mode we want to play.
 
+![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Screens/0003.png)  
 ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Screens/0002.png)
 
 
@@ -124,7 +125,8 @@ We have selected the single player mode and the game starts. We can see our scor
 
 ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Screens/0000.png)  
 
-When we loose
+When we loose and we have used all the coins, the GAME OVER screen appears.
 
+![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Screens/0004.png)  
 
 
