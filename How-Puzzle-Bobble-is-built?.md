@@ -14,6 +14,7 @@ Bub is the main playable character. He must shoot Bubbles out of a Bubble Cannon
 Bob is the second character and is playable in the Versus Mode.
 
 ![](http://vignette1.wikia.nocookie.net/bubblebobble/images/a/ae/Bob_PBO.png/revision/latest/scale-to-width-down/156?cb=20131210023342)
+
 Also, we can find more characters:
 
 Bubble Buster appear inside the blue bubbles.
@@ -42,7 +43,7 @@ Super Socket appear inside the red bubbles.
 
 Stoner appears inside the white bubbles in the game.
 
-![](http://vignette4.wikia.nocookie.net/bubblebobble/images/c/cb/StonerPBDS.png/revision/latest?cb=20150607040709)
+![](http://vignette2.wikia.nocookie.net/bubblebobble/images/d/d1/Stoner_PBO.png/revision/latest?cb=20131210023644)
 
 Here we can see a table with this characters and his name in japanese:
 
