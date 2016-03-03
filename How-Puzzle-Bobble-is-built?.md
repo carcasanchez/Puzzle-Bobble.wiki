@@ -48,7 +48,7 @@ Stoner appears inside the white bubbles in the game.
 ![](http://vignette2.wikia.nocookie.net/bubblebobble/images/d/d1/Stoner_PBO.png/revision/latest?cb=20131210023644)
 
 
-Here we can see a table with this characters and his name in japanese and how they look ingame:
+Here we can see a table with this characters, his name in japanese and how they look ingame:
 
 ![Puzzle Bubble enemies name list](http://s24.postimg.org/5pq3n6fl1/Captura.jpg)
 
