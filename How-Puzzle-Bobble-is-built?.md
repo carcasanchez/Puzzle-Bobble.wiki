@@ -15,6 +15,8 @@ Bob is the second character and is playable in the Versus Mode.
 
 ![](http://vignette1.wikia.nocookie.net/bubblebobble/images/a/ae/Bob_PBO.png/revision/latest/scale-to-width-down/156?cb=20131210023342)
 
+
+
 Also, we can find the enemies:
 
 Bubble Buster appear inside the blue bubbles.
