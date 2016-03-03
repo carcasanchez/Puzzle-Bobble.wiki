@@ -85,6 +85,13 @@ There is also a multiplayer mode in Puzzle Bobble. The game mechanics are a litt
 * The initial distribution of the balls are the same for both players.
 * When a player eliminates a huge amount of balls (4 or more) in one shot, some of them are transfered to the other   player's box.
 
+![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Screens/0019.png)
+
+It's a "best of three" mode, when a player wins two matches, the game ends and this player is considered the winner. We can see how much matches we have won at the bottom of the screen, between the game boxes. 
+
+![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Screens/0020.png) ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Screens/0023.png)
+
+
 
 
 
