@@ -84,7 +84,8 @@ There is also a multiplayer mode in Puzzle Bobble. The game mechanics are a litt
 * The screen is divided by two, so each player have his own game box.
 * The initial distribution of the balls are the same for both players.
 * When a player eliminates a huge amount of balls (4 or more) in one shot, some of them are transfered to the other   player's box.
-* 
+
+
 
 
 ##User Interface
