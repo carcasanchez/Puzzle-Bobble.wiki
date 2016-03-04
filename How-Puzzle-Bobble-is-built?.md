@@ -119,7 +119,7 @@ Finally there are bonus points based on the time you take solving each level, fo
 
 if you solve th level in 5 seconds or less your bonus is 50.000 points.
 
-else: http://s28.postimg.org/5r9x7007h/formula2.jpg
+else: ![Bonus Time Based formula](http://s28.postimg.org/5r9x7007h/formula2.jpg)
 
 ![Bonus Time-Based Points](http://s8.postimg.org/735w06cmd/points2.jpg)
 
