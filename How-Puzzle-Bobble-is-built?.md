@@ -103,24 +103,23 @@ There are 3 different ways puntuable actions.
 
 The first one is simply destroying the bobbles, each bobble is worth 10 points.
 
-Once you destroy some bobbles, if you drop other ones, you will recive an amount of points proportionate to the amount of bobbles you dropped following this table:
+Then once you destroy some bobbles, if you drop other ones, you will recive an amount of points proportionate to the amount of bobbles you dropped following this table:
 
 ![Bobble droped score](http://s23.postimg.org/es57mo3tn/Points_1.jpg)
 
-Notice that each bobble you drop doubles the amount of points received, starting from 20, to the maximum score that is acomplished at 17 bobbles dropped.
+Notice that the score follows this formula:
 
-Bonus points : are awarded based on how fast you completed the stage.
+Points gained = (20^(Number of bobbles dropped))/(10^(Number of bobbles dropped - 1))
+(while 0 <  Number of bobbles dropped <= 17)
 
-Time you completed points awarded
-- 0-5 sec. 50,000
-- 6 sec. 49,160
-- 7 sec. 48,320
-- 8 sec. 47,480
-- 9 sec. 46,640
-- 10 sec. 45,800
-- ...
-- 64 sec. 440
-- 65+ seconds or greater NO BONUS
+Each bobble you drop doubles the amount of points received, starting from 20, to the maximum score that is acomplished at 17 bobbles dropped.
+
+Finally there are bonus points based on the time you take solving each level, following his formula:
+
+if you solve th level in 5 seconds or less your bonus is 50.000 points.
+else: Bonus = 50.000 - (840 * (seconds - 5))
+
+![Bonus Time-Based Points](http://s8.postimg.org/735w06cmd/points2.jpg)
 
 ##2 Players Mode
 There is also a multiplayer mode in Puzzle Bobble. The game mechanics are a little bit different if you are playing with a friend: 
