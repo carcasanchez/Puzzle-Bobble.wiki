@@ -97,27 +97,17 @@ Puzzle Bobble has at least two hundred levels. Due to the limited resources of o
 
 
 
-##Maj que hacer
-Pop bubbles of the same color: each bubble is worth 10 points.
-Drop bubbles: the first bubble is 20, and each additional bubble scores double.
-Thus: bubbles dropped score
-- 1 20
-- 2 40
-- 3 80
-- 4 160
-- 5 320
-- 6 640
-- 7 1280
-- 8 2560
-- 9 5120
-- 10 10240
-- 11 20480
-- 12 40960
-- 13 81920
-- 14 163840
-- 15 327680
-- 16 655360
-- 17 or more 1310720
+##Scores
+
+There are 3 different ways puntuable actions.
+
+The first one is simply destroying the bobbles, each bobble is worth 10 points.
+
+Once you destroy some bobbles, if you drop other ones, you will recive an amount of points proportionate to the amount of bobbles you dropped following this table:
+
+![Bobble droped score](http://s23.postimg.org/es57mo3tn/Points_1.jpg)
+
+Notice that each bobble you drop doubles the amount of points received, starting from 20, to the maximum score that is acomplished at 17 bobbles dropped.
 
 Bonus points : are awarded based on how fast you completed the stage.
 
