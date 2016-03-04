@@ -109,7 +109,7 @@ Then once you destroy some bobbles, if you drop other ones, you will recive an a
 
 Notice that the score follows this formula:
 
-Points gained = (20^(Number of bobbles dropped))/(10^(Number of bobbles dropped - 1))
+Points gained = (20^(Number of bobbles dropped)) / (10^(Number of bobbles dropped - 1))
 
 (while 0 <  Number of bobbles dropped <= 17)
 
