@@ -109,7 +109,7 @@ Then once you destroy some bobbles, if you drop other ones, you will recive an a
 
 Notice that the score follows this formula:
 
-Points gained = (20^(Number of bobbles dropped)) / (10^(Number of bobbles dropped - 1))
+![Points Bobbles Droped formula](http://s29.postimg.org/p0vca98pz/formula1.jpg)
 
 (while 0 <  Number of bobbles dropped <= 17)
 
@@ -119,7 +119,7 @@ Finally there are bonus points based on the time you take solving each level, fo
 
 if you solve th level in 5 seconds or less your bonus is 50.000 points.
 
-else: Bonus = 50.000 - (840 * (seconds - 5))
+else: http://s28.postimg.org/5r9x7007h/formula2.jpg
 
 ![Bonus Time-Based Points](http://s8.postimg.org/735w06cmd/points2.jpg)
 
