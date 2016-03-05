@@ -19,7 +19,7 @@ Bob is the second character that we can play in the 2 players mode. His personal
 
 
 
-Here we can see a table with this characters, his name in Japanese and how they look ingame:
+Here we can see a table with the enemys, his name in Japanese and how they look ingame:
 
 ![Puzzle Bubble enemies name list](http://s24.postimg.org/5pq3n6fl1/Captura.jpg)
 
