@@ -9,7 +9,7 @@ Its characteristic colorful style, animations, sounds, its simple mechanics, the
 ![](https://i.ytimg.com/vi/k0rLMeoGcJk/maxresdefault.jpg)
 
 ##THE STAFF
-![](http://nick-intl.mtvnimages.com/uri/mgid:file:gsp:scenic:/international/nickelodeon.com.au/images/shows/power-rangers/property-header/property-header-power-rangers-samurai-480x270.png?height=0&width=480&matte=true&crop=false)
+![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/FOTOS/Grupo.jpg)
 >We are a team full of very different personalities with unique features, and we are ready to face this challenge in the best way possible. Thanks to these differences, each of us can contribute our personal touch, covering our weaknesses and giving a greater wealth to the final result.
 
 
