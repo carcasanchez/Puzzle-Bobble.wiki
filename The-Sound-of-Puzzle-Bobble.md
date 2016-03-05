@@ -17,12 +17,16 @@ When you introduce the coin, there will be a sound efect while you navegate thro
 
 When a level starts, the music starts playing fast during the first 3 seconds and then gets a normal pace, with the intention to excite the player at the beginning of each level. The music starts to increase his speed as bubbles begin to approach the danger zone, with the intention of adding tension to the player and say indirectly that time is running out. The music is the same at all levels.
 
-At the beginning level, dinosaurs say shrilly "Ready, GO!". If you fail the level, they will say "Bye, bye!".
+
+[In-Game Music](https://www.youtube.com/watch?v=dd3pgLRnYHc)
+
+
+At the beginning level, dinosaurs say shrilly "Ready, GO!". If you fail the level, they will say "Bye, bye!".If you complete a level, they will shout "Yhay!".
 
 Each time you shot bubbles and every time you join up 3 bubbles of the same color, a popping sound will be heared.
+
 
 ##Game-over music
 
 When the player loses, the music stopped and starts playing a new track in the insert-coin menu. If the countdown ends, there will be played a characteristic game-over music.
 
-[In-Game Music](https://www.youtube.com/watch?v=dd3pgLRnYHc)
