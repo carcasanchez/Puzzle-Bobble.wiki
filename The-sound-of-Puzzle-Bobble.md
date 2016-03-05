@@ -28,5 +28,4 @@ Each time you shot bubbles and every time you join up 3 bubbles of the same colo
 
 ##Game-over music
 
-When the player loses, the music stopped and starts playing a new track in the insert-coin menu. If the countdown ends, there will be played a characteristic game-over music.
-
+Once the player loses the game, the music stops and a new track starts playing in the insert coin-menu. If the countdown ends, there will be played a characteristic game-over music.
