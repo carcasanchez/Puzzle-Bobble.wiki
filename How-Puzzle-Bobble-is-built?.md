@@ -48,11 +48,11 @@ In the first level of the game, and each time you repeat a level after being def
 ##Player controls
 The elements the player controls are at the bottom of the screen.
 
-The Arrow: This marks the direction of the bubble shoot.
+**The Arrow:** This marks the direction of the bubble shoot.
 
-The Current Sphere: This is the next sphere the player will shoot.
+**The Current Sphere:** This is the next sphere the player will shoot.
 
-The Coming Sphere: The player is able to see the next sphere he will shot next.
+**The Coming Sphere:** The player is able to see the next sphere he will shot next.
 
 The player is only able to rotate the arrow at right and left, and shoot the current bubble.
 
