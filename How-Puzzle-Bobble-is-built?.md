@@ -4,12 +4,12 @@ Puzzle bobble is a puzzle spin-off of the Bubble Bobble series so, it doesn’t 
 
 We have two main characters, Bub and Bob.
 
-Bub is the main playable character. He must shoot Bubbles out from a Bubble Cannon in order to pop the bubbles at the top of the stage. Bub is a rowdy and cheerful dinosaur, and he is the only playable character available in single player mode.
+**Bub** is the main playable character. He must shoot Bubbles out from a Bubble Cannon in order to pop the bubbles at the top of the stage. Bub is a rowdy and cheerful dinosaur, and he is the only playable character available in single player mode.
 
 ![](http://vignette2.wikia.nocookie.net/bubble-bobble/images/1/11/11285-Bub_large.jpg/revision/latest?cb=20101004204719)
 
 
-Bob is the second character that we can play in the 2 players mode. His personality is completely opposite of Bub, his brother.
+**Bob** is the second character that we can play in the 2 players mode. His personality is completely opposite of Bub, his brother.
 
 ![](http://vignette1.wikia.nocookie.net/bubblebobble/images/a/ae/Bob_PBO.png/revision/latest/scale-to-width-down/156?cb=20131210023342)
 
