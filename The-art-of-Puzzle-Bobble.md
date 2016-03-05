@@ -3,7 +3,7 @@
 
  The greatest attractive of the graphics of Puzzle Bobble are the main characters: the little dinosaurs that have become one of the immediate references to the world of videogames. These little and cute characters have appeared in the series since its inception in Bubble Bobble. 
 
- Despite the addition of a bigger world and more characters, the original still remains as the more recognizable.
+ Despite the addition of a bigger world and more characters, the original one still remains as the more recognizable.
 
 The game uses these little reptilians to create a distended and familiar atmosphere. The use of spherical shapes as the main icon makes the game suitable for all audiences, and the adorable look causes sympathy to the player.
 
