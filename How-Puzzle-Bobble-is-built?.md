@@ -146,3 +146,7 @@ After that, we can insert our name (only 3 letters) to register the score, and f
 A curiosity about this is that the game forbids the initials “SEX” on the high score table, if you try, it gets changed to “AAA”.
 
 ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Screens/0027.png)  ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Screens/0028.png) 
+
+If you complete all the 30 levels you WIN the game, and a "Congratulations" screen will appear. Then, you will see a sequence that shows the end of the game: the dragons coming back to their home, the enemies defeated through the levels, and finally, we can observe how sweetly they are sleeping in his pile of straw.
+
+![](http://s21.postimg.org/iisofcyd3/9_E152_FC251_AB4_FFD93364_E115_D36_CF2_D393703_D6_A0_E742_C.jpg) ![](http://s9.postimg.org/io2d7ire7/6621963_EB28_DB4_E3_FDFC21270_C286_B79_B334_FB2_C2_AA6124.jpg) ![](http://s11.postimg.org/fu8cy0z83/E7_C69_FAB9550_C5258618_E1_F02527_E1_EAD78_E6_D5_A21_FEFC6.jpg) ![](http://s16.postimg.org/xqonowrkl/D6_CB51574_EB6_AE77009_A6_EAF582_A526768_E46_ECD2048_D04.jpg)
