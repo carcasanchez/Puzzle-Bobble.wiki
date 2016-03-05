@@ -143,4 +143,6 @@ When we lose, we have to press the start button (if we have coins to use) or ins
 
 After that, we can insert our name (only 3 letters) to register the score, and finally we can see a ranking with the best scores.
 
+A curiosity about this is that the game forbids the initials “SEX” on the high score table, if you try, it gets changed to “AAA”.
+
 ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Screens/0027.png)  ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Screens/0028.png) 
