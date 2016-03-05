@@ -7,7 +7,7 @@ Tetris was the best known example of fast logic based game.
 
 ## History
 
-Puzzle Bobble was an arcade game created by Taito Corporation, inspired by a previous game of the same company, Bubble Bobble. His name comes from Bub and Bob, the two dinosaurs who manage the bubble cannon.
+Puzzle Bobble was an arcade game created by Taito Corporation, inspired by a previous game of the same company, Bubble Bobble. His name comes from Bub and Bob, the two dinosaurs who manage the bubble cannon in the game.
 
 The version we will do is the original one released in June 1994, also known as Bust-a-Move.
 It is relevant to know there are these 30 other versions until 2015:
