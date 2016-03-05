@@ -15,7 +15,9 @@ Bob is the second character and is playable in the Versus Mode.
 
 
 
-Also, we can find the enemies:
+
+
+Also, we can find the enemies of Bubble Bobble:
 
 Bubble Buster appear inside the blue bubbles.
 
