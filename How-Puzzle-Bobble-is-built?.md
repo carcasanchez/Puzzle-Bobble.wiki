@@ -99,11 +99,11 @@ Puzzle Bobble has at least two hundred levels. Due to the limited resources of o
 
 ##Scores
 
-There are 3 different ways puntuable actions.
+There are 3 different puntuable actions.
 
-The first one is simply destroying the bobbles, each bobble is worth 10 points.
+The first one is simply destroying the bubbles, each bubble is worth 10 points.
 
-Then once you destroy some bobbles, if you drop other ones, you will recive an amount of points proportionate to the amount of bobbles you dropped following this table:
+Then once you destroy some bubbles, if you drop other ones, you will recive an amount of points proportional to the amount of bubbles you dropped following this table:
 
 ![Bobble droped score](http://s23.postimg.org/es57mo3tn/Points_1.jpg)
 
