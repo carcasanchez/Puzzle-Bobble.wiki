@@ -64,7 +64,7 @@ Due to the puzzle nature of this game, all levels are organized in the same way:
 
 Mechanically, the only thing that varies is the disposition of the bubbles: they change their distribution to make the gameplay harder each level. 
 
-Puzzle Bobble has at least two hundred levels. Due to the limited resources of our team, our tribute will reach only the first twenty levels, approximately.
+Puzzle Bobble has thirty levels.
 
 
 
