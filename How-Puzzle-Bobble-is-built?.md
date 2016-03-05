@@ -17,35 +17,6 @@ Bob is the second character that we can play in the 2 players mode. His personal
 
 
 
-Also, we can find the enemies of Bubble Bobble:
-
-Bubble Buster appears inside the blue bubbles.
-
-![](http://vignette2.wikia.nocookie.net/bubblebobble/images/a/a5/Bubble_Buster_PBO.png/revision/latest?cb=20131210023322)
-
-Hullaballoon appears inside yellow bubbles.
-
-![](http://vignette1.wikia.nocookie.net/bubblebobble/images/4/47/Hullaballoon_PBO.png/revision/latest?cb=20140519010208)
-
-Coiley appears inside of the orange bubbles.
-
-![Coiley](http://vignette4.wikia.nocookie.net/bubblebobble/images/b/bf/Coiley_PBO.png/revision/latest?cb=20131210023531)
-
-Incendo appears inside the black bubbles.
-
-![](http://vignette2.wikia.nocookie.net/bubblebobble/images/a/a0/Incendo_PBO.png/revision/latest/scale-to-width-down/160?cb=20131210023601)
-
-Willy Whistle appears inside the green bubbles.
-
-![](http://vignette2.wikia.nocookie.net/bubblebobble/images/5/55/Bubble-bobble-wii-043.jpg/revision/latest?cb=20121216161734)
-
-Super Socket appears inside the red bubbles.
-
-![](http://vignette1.wikia.nocookie.net/bubblebobble/images/0/0f/Bubble-bobble-wii-047.jpg/revision/latest?cb=20121216161813)
-
-Stoner appears inside the white bubbles in the game.
-
-![](http://vignette2.wikia.nocookie.net/bubblebobble/images/d/d1/Stoner_PBO.png/revision/latest?cb=20131210023644)
 
 
 Here we can see a table with this characters, his name in Japanese and how they look ingame:
