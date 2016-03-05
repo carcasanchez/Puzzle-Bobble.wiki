@@ -1,15 +1,15 @@
 ##Narrative 
 
-Puzzle bobble is a puzzle spin-off of the Bubble Bobble series so, it doesn’t have a “own” narrative. The narrative of the original game consists to rescue Bub and Bob’s girlfriend from Cave of Monsters. After defeating Grumple Grommit, Bub and Bob return to their human forms and rescue both girls, along with their parents.
+Puzzle bobble is a puzzle spin-off of the Bubble Bobble series so, it doesn’t have his “own” narrative. The narrative of the original game consists to rescue Bub and Bob’s girlfriend from Cave of Monsters. After defeating Grumple Grommit, Bub and Bob return to their human forms and rescue both girls, along with their parents.
 
 We have two main characters, Bub and Bob.
 
-Bub is the main playable character. He must shoot Bubbles out of a Bubble Cannon in order to pop the bubbles at the top of the stage. Bub is the only playable character available to the player outside of 2 players mode.
+Bub is the main playable character. He must shoot Bubbles out from a Bubble Cannon in order to pop the bubbles at the top of the stage. Bub is a rowdy and cheerful dinosaur, and he is the only playable character available in single player mode.
 
 ![](http://vignette2.wikia.nocookie.net/bubble-bobble/images/1/11/11285-Bub_large.jpg/revision/latest?cb=20101004204719)
 
 
-Bob is the second character and is playable in the Versus Mode.
+Bob is the second character that we can play in the 2 players mode. His personality is completely opposite of Bub, his brother.
 
 ![](http://vignette1.wikia.nocookie.net/bubblebobble/images/a/ae/Bob_PBO.png/revision/latest/scale-to-width-down/156?cb=20131210023342)
 
