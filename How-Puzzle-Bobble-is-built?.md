@@ -111,7 +111,7 @@ Notice that the score follows this formula:
 
 ![Points Bobbles Dropped formula](http://s29.postimg.org/p0vca98pz/formula1.jpg)
 
-(While 0 <  Number of bobbles dropped <= 17)
+(While Number of bobbles dropped <= 17)
 
 Each bobble you drop doubles the amount of points received, starting from 20, to the maximum score that is accomplished at 17 bobbles dropped.
 
