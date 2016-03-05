@@ -1,6 +1,6 @@
 ##Narrative 
 
-Puzzle bobble is a puzzle spin-off of the Bubble Bobble series so, it doesn’t have a “own” narrative. The narrative of the original game consists to rescue Bub and Bob’s  girlfriends from Cave of Monsters. After defeating Grumple Grommit, Bub and Bob return to their human forms and rescue both girls, along with their parents.
+Puzzle bobble is a puzzle spin-off of the Bubble Bobble series so, it doesn’t have a “own” narrative. The narrative of the original game consists to rescue Bub and Bob’s girlfriend from Cave of Monsters. After defeating Grumple Grommit, Bub and Bob return to their human forms and rescue both girls, along with their parents.
 
 We have two main characters, Bub and Bob.
 
@@ -19,27 +19,27 @@ Bob is the second character and is playable in the Versus Mode.
 
 Also, we can find the enemies of Bubble Bobble:
 
-Bubble Buster appear inside the blue bubbles.
+Bubble Buster appears inside the blue bubbles.
 
 ![](http://vignette2.wikia.nocookie.net/bubblebobble/images/a/a5/Bubble_Buster_PBO.png/revision/latest?cb=20131210023322)
 
-Hullaballoon appear inside a yellow bubbles.
+Hullaballoon appears inside yellow bubbles.
 
 ![](http://vignette1.wikia.nocookie.net/bubblebobble/images/4/47/Hullaballoon_PBO.png/revision/latest?cb=20140519010208)
 
-Coiley appear inside of the orange bubbles.
+Coiley appears inside of the orange bubbles.
 
 ![Coiley](http://vignette4.wikia.nocookie.net/bubblebobble/images/b/bf/Coiley_PBO.png/revision/latest?cb=20131210023531)
 
-Incendo appear inside the black bubbles.
+Incendo appears inside the black bubbles.
 
 ![](http://vignette2.wikia.nocookie.net/bubblebobble/images/a/a0/Incendo_PBO.png/revision/latest/scale-to-width-down/160?cb=20131210023601)
 
-Willy Whistle appear inside the green bubbles.
+Willy Whistle appears inside the green bubbles.
 
 ![](http://vignette2.wikia.nocookie.net/bubblebobble/images/5/55/Bubble-bobble-wii-043.jpg/revision/latest?cb=20121216161734)
 
-Super Socket appear inside the red bubbles.
+Super Socket appears inside the red bubbles.
 
 ![](http://vignette1.wikia.nocookie.net/bubblebobble/images/0/0f/Bubble-bobble-wii-047.jpg/revision/latest?cb=20121216161813)
 
@@ -48,7 +48,7 @@ Stoner appears inside the white bubbles in the game.
 ![](http://vignette2.wikia.nocookie.net/bubblebobble/images/d/d1/Stoner_PBO.png/revision/latest?cb=20131210023644)
 
 
-Here we can see a table with this characters, his name in japanese and how they look ingame:
+Here we can see a table with this characters, his name in Japanese and how they look ingame:
 
 ![Puzzle Bubble enemies name list](http://s24.postimg.org/5pq3n6fl1/Captura.jpg)
 
@@ -58,36 +58,36 @@ Here we can see a table with this characters, his name in japanese and how they 
 
 
 
-The player must match 3 or more spheres of the same color to make them disappear. When all the bubbles  are eliminated, the level is finished and you can start the next one.
+The player must match 3 or more spheres of the same colour to make them disappear. When all the bubbles are eliminated, the level is finished and you can start the next one.
 
-The spheres are placed at the top of the screen. The player must destroy them shooting his or her own spheres. Once shot,  they can bounce off the walls of the level until they hit another bubble. If the sphere collides with at least other two of the same color, they will disappear. Otherwise, the sphere will stay there until the player eliminates it.
+The spheres are placed at the top of the screen. The player must destroy them shooting his or her own spheres. Once shot,  they can bounce off the walls of the level until they hit another bubble. If the sphere collides with at least other two of the same colour, they will disappear. Otherwise, the sphere will stay there until the player eliminates it.
 
 If the player manages to eliminate a combination of spheres having other spheres connected only to them, these spheres will fall, and the player will get extra points. Spheres connected only to lateral walls will fall too.
 ![](http://s22.postimg.org/hfe9bx6f5/Caida.jpg)
-The danger zone is the the bottom part of the screen, where the firing mechanism is, divided from the rest of the level with a line. If the spheres get into this area, the player loses the game.
+The danger zone is the bottom part of the screen, where the firing mechanism is, divided from the rest of the level with a line. If the spheres get into this area, the player loses the game.
 ![](http://s22.postimg.org/j4nt3d329/Game_Lost.jpg)
-The roof will eventually descends when the player reaches a number of shoots, making the game zone smaller, and approaching the bobbles to the danger zone. The number of shoots you can do until the roof goes down depends on the distance of the danger zone from the nearest bubble, not the level or time: as closer the bubble is, fewer shoots you can do until the roof descends. That number varies between nine and five.
+The roof will eventually descend when the player reaches a number of shoots, making the game zone smaller, and approaching the bobbles to the danger zone. The number of shoots you can do until the roof goes down depends on the distance of the danger zone from the nearest bubble, not the level or time: as closer the bubble is, fewer shoots you can do until the roof descends. That number varies between nine and five.
 ![](http://s27.postimg.org/b2g57k12b/Pared.jpg)
-The player has 10 seconds to make a shot. If at that time he or she has not been able to decide, the sphere is automatically triggered to where  the player were pointing at that moment. The game warns you when 5 seconds remain with an animation.
+The player has 10 seconds to make a shot. If at that time he or she has not been able to decide, the sphere is automatically triggered to where the player were pointing at that moment. The game warns you when 5 seconds remain with an animation.
 
 In the first level of the game, and each time you repeat a level after being defeated, a guide line will appear on screen.
 
 ![](http://s14.postimg.org/glgecfjvl/0003.png)
 
 ##Player controls
-The elements the player control are at the bottom of the screen.
+The elements the player controls are at the bottom of the screen.
 
-The Arrow: This marks the direction of the bubble shooted.
+The Arrow: This marks the direction of the bubble shoot.
 
 The Current Sphere: This is the next sphere the player will shoot.
 
-The Coming Sphere: The player is able to see the next sphere he or she will must shoot after the current one.
+The Coming Sphere: The player is able to see the next sphere he will shot next.
 
 The player is only able to rotate the arrow at right and left, and shoot the current bubble.
 
 ##Level analysis 
 
-Due to the puzzle nature of this game, all levels are organizated in the same way: a background that changes every three levels; a delimited space, where bubbles are distributed at the top; and the dinosaurs, the danger zone, and the bubble-shooter, at the bottom. The player score is at the upper-left corner.
+Due to the puzzle nature of this game, all levels are organized in the same way: a background that changes every three levels; a delimited space, where bubbles are distributed at the top; and the dinosaurs, the danger zone, and the bubble-shooter, at the bottom. The player score is at the upper-left corner.
 
 ![Example of a Puzzle Bobble level](http://s17.postimg.org/5s5m5tmsv/0009.png)
 
@@ -99,27 +99,27 @@ Puzzle Bobble has at least two hundred levels. Due to the limited resources of o
 
 ##Scores
 
-There are 3 different puntuable actions.
+There are 3 different ways to improve your score.
 
-The first one is simply destroying the bubbles, each bubble is worth 10 points.
+The first one is simply destroying the bobbles, each bobble is worth 10 points.
 
-Then once you destroy some bubbles, if you drop other ones, you will recive an amount of points proportional to the amount of bubbles you dropped following this table:
+Then once you destroy some bubbles, if you drop other ones, you will receive an amount of points proportional to the amount of bubbles you dropped following this table:
 
-![Bobble droped score](http://s23.postimg.org/es57mo3tn/Points_1.jpg)
+![Bobble dropped score](http://s23.postimg.org/es57mo3tn/Points_1.jpg)
 
 Notice that the score follows this formula:
 
-![Points Bobbles Droped formula](http://s29.postimg.org/p0vca98pz/formula1.jpg)
+![Points Bobbles Dropped formula](http://s29.postimg.org/p0vca98pz/formula1.jpg)
 
-(while 0 <  Number of bobbles dropped <= 17)
+(While 0 <  Number of bobbles dropped <= 17)
 
-Each bobble you drop doubles the amount of points received, starting from 20, to the maximum score that is acomplished at 17 bobbles dropped.
+Each bobble you drop doubles the amount of points received, starting from 20, to the maximum score that is accomplished at 17 bobbles dropped.
 
 Finally there are bonus points based on the time you take solving each level, following his formula:
 
-if you solve th level in 5 seconds or less your bonus is 50.000 points.
+If you solve the level in 5 seconds or less your bonus is 50.000 points.
 
-else:
+Else:
 
 ![Bonus Time Based formula](http://s28.postimg.org/5r9x7007h/formula2.jpg)
 
@@ -130,11 +130,11 @@ There is also a multiplayer mode in Puzzle Bobble. The game mechanics are a litt
 * There are no levels.
 * The screen is divided by two, so each player have his own game box.
 * The initial distribution of the balls is always the same, and it's symmetrical, oriented around the Y axis.
-* When a player eliminates a huge amount of balls (4 or more) in one shot, some of them are transfered to the other   player's box.
+* When a player eliminates a huge amount of balls (4 or more) in one shot, some of them are transferred to the other   player's box.
 
 ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Screens/0019.png)
 
-It's a "best of three" mode, when a player wins two rounds, the game ends and this player is considered the winner of the match. We can see how much matches we have won and what is the round that we are playing at the bottom of the screen, between the game boxes. 
+It's a "best of three" mode, when a player wins two rounds, the game ends and this player is considered the winner of the match. We can see how much matches we have won and which round we are playing at the bottom of the screen, between the game boxes. 
 
 ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Screens/0020.png) ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Screens/0023.png)
 
@@ -144,9 +144,9 @@ It's a "best of three" mode, when a player wins two rounds, the game ends and th
 
 ##User Interface
 
-In this  section we are going to see the different title screens the game shows to the player and all the information it gives us when we are playing. Let's start:
+In this section we are going to see the different title screens the game shows to the player and all the information it gives us when we are playing. Let's start:
 
-When we start the game, we can see an animated sequence that presents the title of the game. It introduces the main element we are going to interact with: balls, too many balls. Then, the bubble dragons Bob and Bub appear from the sides of the screen, eliminating all the espheres. 
+When we start the game, we can see an animated sequence that presents the title of the game. It introduces the main element we are going to interact with: balls, too many balls. Then, the bubble dragons Bob and Bub appear from the sides of the screen, eliminating all the spheres. 
 
 ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Screens/0005.png) ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Screens/0006.png) ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Screens/0007.png) ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Screens/0008.png) ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Screens/0009.png) ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Screens/0010.png) ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Screens/0011.png) ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Screens/0012.png) ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Screens/0013.png) ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Screens/0014.png) ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Screens/0015.png) ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Screens/0016.png) ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Screens/0017.png) ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Screens/0018.png) 
 
