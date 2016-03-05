@@ -1,7 +1,7 @@
 ##  Genre
 Puzzle Bobble is a fast logic based game where the player has a limited time and actions to complete the level at which it faces.
 
-The score for each level depends on how quickly the level is completed (Explained in "How Puzzle Bobble is built?").
+The score for each level depends on how quickly the level is completed.
 
 Tetris was the best known example of fast logic based game.
 
