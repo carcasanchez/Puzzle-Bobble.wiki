@@ -1,11 +1,11 @@
 #A bubbling fantasy
 ![](http://vignette4.wikia.nocookie.net/bubblebobble/images/7/7c/Puzzle-bobble-universe-arte-009.jpg/revision/latest?cb=20121216162109)
 
- The greatest atractive of the graphics of Puzzle Bobble are the main characters: the little dinosaurs that have become one of the immediate references to the world of videogames. These little and cute characters have appeared in the series since its inception in Bubble Bobble. 
+ The greatest attractive of the graphics of Puzzle Bobble are the main characters: the little dinosaurs that have become one of the immediate references to the world of videogames. These little and cute characters have appeared in the series since its inception in Bubble Bobble. 
 
  Despite the addition of a bigger world and more characters, the original still remains as the more recognizable.
 
-The game use these little reptilians to create a distended and familiar atmosphere. The use of spherical shapes as the main icon makes the game suitable for all audiences, and the adorable look causes sympathy to the player.
+The game uses these little reptilians to create a distended and familiar atmosphere. The use of spherical shapes as the main icon makes the game suitable for all audiences, and the adorable look causes sympathy to the player.
 
 
 ###The sprites
@@ -18,7 +18,7 @@ We use the original arcade version sprites for our tribute:
 
 This are the sprites of the first twenty levels, captured directly from an emulated version of the original arcade.
 
-All levels are artistically similar: only the background and the bubbles disposition varies from one to other.
+All levels are artistically similar: only the background and the bubbles disposition vary from one to other.
 
 
 Level 1
