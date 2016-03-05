@@ -35,7 +35,7 @@ Its characteristic colorful style, animations, sounds, its simple mechanics, the
 ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/FOTOS/JordiC.jpg)
 
 ##INDEX
-1. [The Original Puzzle Bobble](https://github.com/carcasanchez/Puzzle-Bobble/wiki/The-original-Puzzle-Bobble)
-2. [How Puzzle Bobble is Built?](https://github.com/carcasanchez/Puzzle-Bobble/wiki/How-Puzzle-Bobble-is-built%3F)
-3. [The Art of Puzzle Bobble](https://github.com/carcasanchez/Puzzle-Bobble/wiki/The-Art-of-Puzzle-Bobble)
+1. [The original Puzzle Bobble](https://github.com/carcasanchez/Puzzle-Bobble/wiki/The-original-Puzzle-Bobble)
+2. [How puzzle Bobble is Built?](https://github.com/carcasanchez/Puzzle-Bobble/wiki/How-Puzzle-Bobble-is-built%3F)
+3. [The art of Puzzle Bobble](https://github.com/carcasanchez/Puzzle-Bobble/wiki/The-Art-of-Puzzle-Bobble)
 4. [The Sound of Puzzle Bobble](https://github.com/carcasanchez/Puzzle-Bobble/wiki/The-Sound-of-Puzzle-Bobble)
