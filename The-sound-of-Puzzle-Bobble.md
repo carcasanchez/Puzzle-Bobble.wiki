@@ -1,5 +1,7 @@
 #Music and FX
 
+>You can find each sample, music, sound effect... of the game that we will implement in our repository, in mp3 format with its respective names so you can easily identify each one.
+
 We will tell a piece from the music and sound effects.
 Puzzle Bobble has a very catchy music feature, which allows the player gets a better immersion in the game. 
 
@@ -44,5 +46,3 @@ If the player complete all the 30 levels, the music will change, noticing the pl
 Once the player loses the game, the music stops and a new track starts playing in the insert coin-menu. If the countdown ends, there will be played a characteristic game-over music.
 
 [Continue?](https://www.youtube.com/watch?v=fifX4BKpjJc&index=5&list=PLXRkwGvXTai7U1vxNmi6HqRuqGK4ow4uq)
-
->You can find each sample, music, sound effect... of the game that we will implement in our repository, in mp3 format with his respective names so you can easily identify them.
