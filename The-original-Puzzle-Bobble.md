@@ -1,5 +1,5 @@
 ## Genre
-Puzzle Bobble is a fast logic based game where the player has a limited time and actions to complete the level at which it faces.
+Puzzle Bobble is a **fast logic based game** where the player has a limited time and actions to complete the level at which it faces.
 
 The score for each level depends on how quickly the level is completed.
 
@@ -42,7 +42,7 @@ It is relevant to know there are these 30 other versions until 2015:
 - 2014: Bubblen March (iOS, Android)
 - 2015: Puzzle Bobble for Kakao (iOS, Android)
 
-The development team that worked on Puzzle Bubble are the following:
+The **development team** that worked on Puzzle Bubble are the following:
 - Game designer: Seiichi Nakakuki
 - Programmer & Game designer: Tkhc.02
 - Programmer & System designer: Tmr
