@@ -63,13 +63,13 @@ Due to the puzzle nature of this game, all levels are organized in the same way:
 
 Mechanically, the only thing that varies is the disposition of the bubbles: they change their distribution to make the gameplay harder each level. 
 
-Puzzle Bobble has thirty levels.
+Puzzle Bobble has a total of 30 levels.
 
 
 
 ##Scores
 
-There are 3 different ways to improve your score.
+There are 3 different ways to increment your score.
 
 The first one is simply destroying the bobbles, each bobble is worth 10 points.
 
@@ -102,11 +102,11 @@ There is also a multiplayer mode in Puzzle Bobble. The game mechanics are a litt
 * The initial distribution of the balls is always the same, and it's symmetrical, oriented around the Y axis.
 * When a player eliminates a huge amount of balls (4 or more) in one shot, some of them are transferred to the other   player's box.
 
-![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Screens/0019.png)
+![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Photos_Images/Screens/0019.png)
 
 It's a "best of three" mode, when a player wins two rounds, the game ends and this player is considered the winner of the match. We can see how much matches we have won and which round we are playing at the bottom of the screen, between the game boxes. 
 
-![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Screens/0020.png) ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Screens/0023.png)
+![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Photos_Images/Screens/0020.png) ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Photos_Images/Screens/0023.png)
 
 
 
@@ -118,33 +118,33 @@ In this section we are going to see the different title screens the game shows t
 
 When we start the game, we can see an animated sequence that presents the title of the game. It introduces the main element we are going to interact with: balls, too many balls. Then, the bubble dragons Bob and Bub appear from the sides of the screen, eliminating all the spheres. 
 
-![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Screens/0009.png) ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Screens/0011.png) ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Screens/0017.png) 
+![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Photos_Images/Screens/0009.png) ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Photos_Images/Screens/0011.png) ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Photos_Images/Screens/0017.png) 
 
 When the animation ends, the main menu screen appears, where we can appreciate the title of the game, the two main characters, the developer company (Taito) logo and the year of the publication.
 
-![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Screens/0001.png)
+![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Photos_Images/Screens/0001.png)
 
 If we are 10 seconds without pressing any button, the game will introduce a short tutorial about the mechanics and the Win/Lose conditions. After that, we can see the scores screen. Finally, a small gameplay of the single and multiplayer mode is shown to us. These loop of sequences is repeated until we insert a coin. 
 
-![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Screens/0030.png) ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Screens/0031.png) ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Screens/0032.png) ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Screens/0033.png) ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Screens/0034.png)
+![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Photos_Images/Screens/0030.png) ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Photos_Images/Screens/0031.png) ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Photos_Images/Screens/0032.png) ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Photos_Images/Screens/0033.png) ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Photos_Images/Screens/0034.png)
 
 We have selected the single player mode and the game starts. We can see our score on the top of the screen. The level we are currently playing is shown at the bottom, and at the left there is Bob saying us that we can press the 2P button to play the 2 players mode
 
-![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Screens/0000.png)  
+![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Photos_Images/Screens/0000.png)  
 
 At the end of each level we can see the time we spent at it and the points we have earned.
 
-![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Screens/0026.png) 
+![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Photos_Images/Screens/0026.png) 
 
 When we lose, we have to press the start button (if we have coins to use) or insert more coins to continue the game. If we have used all the coins or the time ends, the GAME OVER screen appears.
 
-![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Screens/0025.png)  ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Screens/0036.png)  ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Screens/0004.png)  
+![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Photos_Images/Screens/0025.png)  ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Photos_Images/Screens/0036.png)  ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Photos_Images/Screens/0004.png)  
 
 After that, we can insert our name (only 3 letters) to register the score, and finally we can see a ranking with the best scores.
 
 A curiosity about this is that the game forbids the initials “SEX” on the high score table, if you try, it gets changed to “AAA”.
 
-![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Screens/0027.png)  ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Screens/0028.png) 
+![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Photos_Images/Screens/0027.png)  ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Photos_Images/Screens/0028.png) 
 
 If you complete all the 30 levels you WIN the game, and a "Congratulations" screen will appear. Then, you will see a sequence that shows the end of the game: the dragons coming back to their home, the enemies defeated through the levels, and finally, we can observe how sweetly they are sleeping in his pile of straw.
 
