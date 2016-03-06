@@ -1,10 +1,10 @@
 ##Narrative 
 
-Puzzle bobble is a puzzle spin-off of the Bubble Bobble series so, it doesn’t have his “own” narrative. The narrative of the original game consists to rescue Bub and Bob’s girlfriend from Cave of Monsters. After defeating Grumple Grommit, the main villian, Bub and Bob return to their human forms and rescue both girls, along with their parents.
+Puzzle Bobble is a puzzle game, spin-off of the Bubble Bobble series, so it doesn’t have his “own” narrative. The main story of the original game consists to rescue Bub and Bob’s girlfriends from Cave of Monsters. After defeating Grumple Grommit, the main villian, Bub and Bob return to their human forms and rescue both girls, along with their parents.
 
 
 
-**Bub** is the main playable character. He must shoot Bubbles out from a Bubble Cannon in order to pop the bubbles at the top of the stage. Bub is a rowdy and cheerful dinosaur, and he is the only playable character available in single player mode.
+**Bub** is the main playable character. He must shoot Bubbles out from a Bubble Cannon in order to pop the other ones at the top of the stage. Bub is a rowdy and cheerful dinosaur, and he is the only playable character available in single player mode.
 
 ![](http://vignette2.wikia.nocookie.net/bubble-bobble/images/1/11/11285-Bub_large.jpg/revision/latest?cb=20101004204719)
 
@@ -18,7 +18,7 @@ Puzzle bobble is a puzzle spin-off of the Bubble Bobble series so, it doesn’t 
 
 
 
-The enemys of Bubble Bobble appear inside the spheres of Puzzle Bobble. Here we can see a table with them, his name in Japanese and how they look ingame:
+The enemiess of Bubble Bobble appear inside the spheres of Puzzle Bobble. Here we can see a table with them, his name in Japanese and how they look ingame:
 
 ![Puzzle Bubble enemies name list](http://s24.postimg.org/5pq3n6fl1/Captura.jpg)
 
@@ -28,7 +28,7 @@ The enemys of Bubble Bobble appear inside the spheres of Puzzle Bobble. Here we 
 
 
 
-The player must match 3 or more spheres of the same colour to make them disappear. When all the bubbles are eliminated, the level is finished and you can start the next one.
+The player must match 3 or more bubbles of the same color to make them disappear. When all the bubbles are eliminated, the level is finished and you can start the next one.
 
 The spheres are placed at the top of the screen. The player must destroy them shooting his or her own spheres. Once shot,  they can bounce off the walls of the level until they hit another bubble. If the sphere collides with at least other two of the same colour, they will disappear. Otherwise, the sphere will stay there until the player eliminates it.
 
