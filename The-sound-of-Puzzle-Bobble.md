@@ -11,20 +11,19 @@ When the game starts, a cinematic is shown, in which the dinosaurs begin to pop 
 ##Tutorial, score screen and starting the game
 
 In the tutorial and the score screen, there will be no sound.
-When you introduce the coin, there will be a sound effect while you navigate through player's menu and the music will begin. 
+When you introduce the coin, there will be a sound effect when you navigate through player's menu and then, after choosing an option, the music will begin. 
 
 ##In-level sound
 
-When a level starts, the music starts playing fast during the first 3 seconds and then gets a normal pace, with the intention to excite the player at the beginning of each level. The music starts to increase his speed as bubbles begin to approach the danger zone, with the intention of adding tension to the player and say indirectly that time is running out. The music is the same at all levels.
+When a level starts, the music starts playing fast during the first 3 seconds and then gets a normal pace, with the intention to excite the player at the beginning of each level. The music starts to increase his speed as bubbles begin to approach the danger zone, that fact adds tension to the player and says indirectly that time is running out. The music is the same at all levels.
 
 
-[In-Game Music](https://www.youtube.com/watch?v=dd3pgLRnYHc)
+[1 Player Mode](https://www.youtube.com/watch?v=dd3pgLRnYHc)
 
 
-At the beginning level, dinosaurs say shrilly "Ready, GO!". If you fail the level, they will say "Bye, bye!". If you complete a level, they will shout "Yhay!".
+At the beginning level, dinosaurs say shrilly "Ready, GO!". If you fail the level, they will say "Bye, bye!". If you complete a level, they will shout "GO!", again.
 
-Each time you shot bubbles and every time you join up 3 bubbles of the same colour, a popping sound will be heard.
-
+Each time you shot and every time you match 3 bubbles of the same colour, a popping sound will be heard. If you  join up more than three balls in a shot, you can hear a different type of sound effect. The same mechanic is implemented in the score sound (two different sounds can be heared). Another sound that you will hear lots of times is the bounce of the bubbles when they collide with the walls.
 
 ##Game-over music
 
