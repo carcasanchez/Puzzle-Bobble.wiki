@@ -18,7 +18,7 @@ Puzzle Bobble is a puzzle game, spin-off of the Bubble Bobble series, so it does
 
 
 
-The enemies of Bubble Bobble appear inside the spheres of Puzzle Bobble. Here we can see a table with them, his name in Japanese and how they look ingame:
+The **enemies** of Bubble Bobble appear inside the spheres of Puzzle Bobble. Here we can see a table with them, his name in Japanese and how they look ingame:
 
 ![Puzzle Bubble enemies name list](http://s24.postimg.org/5pq3n6fl1/Captura.jpg)
 
@@ -28,7 +28,7 @@ The enemies of Bubble Bobble appear inside the spheres of Puzzle Bobble. Here we
 
 
 
-The player must match 3 or more bubbles of the same color to make them disappear. When all the bubbles are eliminated, the level is finished and you can start the next one.
+The player must **match 3 or more bubbles of the same color** to make them disappear. When all the bubbles are eliminated, the level is finished and you can start the next one.
 
 The spheres are placed at the top of the screen. The player must destroy them shooting his or her own spheres. Once shot,  they can bounce off the walls of the level until they hit another bubble. If the sphere collides with at least other two of the same colour, they will disappear. Otherwise, the sphere will stay there until the player eliminates it.
 
@@ -63,7 +63,7 @@ Due to the puzzle nature of this game, all levels are organized in the same way:
 
 Mechanically, the only thing that varies is the disposition of the bubbles: they change their distribution to make the gameplay harder each level. 
 
-Puzzle Bobble has a total of 30 levels, and that means 30 different bubbles dispositions and 10 different backgrounds.
+Puzzle Bobble has a total of 30 levels, so that means 30 different bubbles dispositions and 10 different backgrounds.
 
 An interesting point to remark we have noticed is that levels 8, 16 and 26 are harder than the rest. This huge increment of difficulty happens because of the composition of the bubbles: we can't find two balls of the same color together, and we have to eliminate them from 4 entire rows.
 
@@ -71,13 +71,13 @@ An interesting point to remark we have noticed is that levels 8, 16 and 26 are h
 
 There are 3 different ways to increment your score.
 
-The first one is simply destroying the bobbles, each bobble is worth 10 points.
+The first one is simple, destroying the bubbles (each bobble is worth 10 points).
 
-Then once you destroy some bubbles, if you drop other ones, you will receive an amount of points proportional to the amount of bubbles you dropped following this table:
+Then, once you destroy some bubbles, if you drop other ones, you will receive an amount of points proportional to the amount of bubbles you dropped following this table:
 
 ![Bobble dropped score](http://s23.postimg.org/es57mo3tn/Points_1.jpg)
 
-Notice that the score follows this equation:
+Notice that the score follows this formula:
 
 ![Points Bobbles Dropped formula](http://s29.postimg.org/p0vca98pz/formula1.jpg)
 
@@ -116,19 +116,19 @@ It's a "best of three" mode, when a player wins two rounds, the game ends and th
 
 In this section we are going to see the different title screens the game shows to the player and all the information it gives us when we are playing. Let's start:
 
-When we start the game, we can see an animated sequence that presents the title of the game. It introduces the main element we are going to interact with: balls, too many balls. Then, the bubble dragons Bob and Bub appear from the sides of the screen, eliminating all the spheres. 
+When we start the game, we can see an animated sequence that presents the **title of the game**. It introduces the main element we are going to interact with: balls, too many balls. Then, the bubble dragons Bob and Bub appear from the sides of the screen, eliminating all the spheres. 
 
 ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Photos_Images/Screens/0009.png) ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Photos_Images/Screens/0011.png) ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Photos_Images/Screens/0017.png) 
 
-When the animation ends, the main menu screen appears, where we can appreciate the title of the game, the two main characters, the developer company (Taito) logo and the year of the publication.
+When the animation ends, the **Main Menu** screen appears, where we can appreciate the title of the game, the two main characters, the developer company (Taito) logo and the year of the publication. Its combination of vivid colors (yellow, purple...) in contrast to the dark background catch the attention of the player, making him to take a look at this game.
 
 ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Photos_Images/Screens/0001.png)
 
-If we are 10 seconds without pressing any button, the game will introduce a short tutorial about the mechanics and the Win/Lose conditions. After that, we can see the scores screen. Finally, a small gameplay of the single and multiplayer mode is shown to us. These loop of sequences is repeated until we insert a coin. 
+If we are 10 seconds without pressing any button, the game will introduce a short **tutorial** about the mechanics and the Win/Lose conditions. After that, we can see the scores screen. Finally, a small gameplay of the single and multiplayer mode is shown to us. These loop of sequences is repeated until we insert a coin. 
 
 ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Photos_Images/Screens/0030.png) ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Photos_Images/Screens/0031.png) ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Photos_Images/Screens/0032.png) ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Photos_Images/Screens/0033.png) ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Photos_Images/Screens/0034.png)
 
-We have selected the single player mode and the game starts. We can see our score on the top of the screen. The level we are currently playing is shown at the bottom, and at the left there is Bob saying us that we can press the 2P button to play the 2 players mode
+We have selected the **Single Player Mode** and the game starts. We can see our score on the top of the screen. The level we are currently playing is shown at the bottom, and at the left there is Bob saying us that we can press the 2P button to play the 2 players mode
 
 ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Photos_Images/Screens/0000.png)  
 
