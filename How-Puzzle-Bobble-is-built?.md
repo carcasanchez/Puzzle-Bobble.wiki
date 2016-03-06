@@ -100,7 +100,7 @@ There is also a multiplayer mode in Puzzle Bobble. The game mechanics are a litt
 * There are no levels.
 * The screen is divided by two, so each player have his own game box.
 * The initial distribution of the balls is always the same, and it's symmetrical, oriented around the Y axis.
-* When a player eliminates a huge amount of balls (4 or more) in one shot, some of them are transferred to the other   player's box.
+* When a player have eliminated a huge amount of balls, some of them are transferred to the other player's box adding pression to him.
 
 ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Photos_Images/Screens/0019.png)
 
