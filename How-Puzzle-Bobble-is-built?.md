@@ -1,8 +1,8 @@
 ##Narrative 
 
-Puzzle bobble is a puzzle spin-off of the Bubble Bobble series so, it doesn’t have his “own” narrative. The narrative of the original game consists to rescue Bub and Bob’s girlfriend from Cave of Monsters. After defeating Grumple Grommit, Bub and Bob return to their human forms and rescue both girls, along with their parents.
+Puzzle bobble is a puzzle spin-off of the Bubble Bobble series so, it doesn’t have his “own” narrative. The narrative of the original game consists to rescue Bub and Bob’s girlfriend from Cave of Monsters. After defeating Grumple Grommit, the main villian, Bub and Bob return to their human forms and rescue both girls, along with their parents.
 
-We have two main characters, Bub and Bob.
+
 
 **Bub** is the main playable character. He must shoot Bubbles out from a Bubble Cannon in order to pop the bubbles at the top of the stage. Bub is a rowdy and cheerful dinosaur, and he is the only playable character available in single player mode.
 
@@ -18,8 +18,7 @@ We have two main characters, Bub and Bob.
 
 
 
-
-Here we can see a table with the enemys, his name in Japanese and how they look ingame:
+The enemys of Bubble Bobble appear inside the spheres of Puzzle Bobble. Here we can see a table with them, his name in Japanese and how they look ingame:
 
 ![Puzzle Bubble enemies name list](http://s24.postimg.org/5pq3n6fl1/Captura.jpg)
 
