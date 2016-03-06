@@ -63,9 +63,9 @@ Due to the puzzle nature of this game, all levels are organized in the same way:
 
 Mechanically, the only thing that varies is the disposition of the bubbles: they change their distribution to make the gameplay harder each level. 
 
-Puzzle Bobble has a total of 30 levels.
+Puzzle Bobble has a total of 30 levels, and that means 30 different bubbles dispositions and 10 different backgrounds.
 
-
+An interesting point to remark we have noticed is that levels 8, 16 and 26 are harder than the rest. This huge increment of difficulty happens because of the composition of the bubbles: we can't find two balls of the same color together, and we have to eliminate them from 4 rows.
 
 ##Scores
 
