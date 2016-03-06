@@ -18,7 +18,7 @@ Puzzle Bobble is a puzzle game, spin-off of the Bubble Bobble series, so it does
 
 
 
-The enemiess of Bubble Bobble appear inside the spheres of Puzzle Bobble. Here we can see a table with them, his name in Japanese and how they look ingame:
+The enemies of Bubble Bobble appear inside the spheres of Puzzle Bobble. Here we can see a table with them, his name in Japanese and how they look ingame:
 
 ![Puzzle Bubble enemies name list](http://s24.postimg.org/5pq3n6fl1/Captura.jpg)
 
@@ -65,7 +65,7 @@ Mechanically, the only thing that varies is the disposition of the bubbles: they
 
 Puzzle Bobble has a total of 30 levels, and that means 30 different bubbles dispositions and 10 different backgrounds.
 
-An interesting point to remark we have noticed is that levels 8, 16 and 26 are harder than the rest. This huge increment of difficulty happens because of the composition of the bubbles: we can't find two balls of the same color together, and we have to eliminate them from 4 rows.
+An interesting point to remark we have noticed is that levels 8, 16 and 26 are harder than the rest. This huge increment of difficulty happens because of the composition of the bubbles: we can't find two balls of the same color together, and we have to eliminate them from 4 entire rows.
 
 ##Scores
 
