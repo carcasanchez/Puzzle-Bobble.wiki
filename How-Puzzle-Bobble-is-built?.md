@@ -154,4 +154,4 @@ After that, credits appear on the screen, showing us all the people who collabor
 
 ![](http://s14.postimg.org/ma1dycrk1/56575_FE699_BD9_B03_C886047762_B677737226_C92845641_F8.jpg)
 
-You will be able to register your score with a 3 letters name at the end.
+You will be able to register your score with a 3 letters name at the end (is the same register process as when you lose the game).
