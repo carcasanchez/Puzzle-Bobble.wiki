@@ -1,9 +1,9 @@
 #Music and FX
 
->You can find each sample, music, sound effect... of the game that we will implement in our repository, in mp3 format with its respective names so you can easily identify each one.
+>You can find each sample, music, sound effect... of the origina game [here](https://github.com/carcasanchez/Puzzle-Bobble/tree/master/Music_FX), in mp3 format, with its respective names so you can easily identify each one.
 
-We will tell a piece from the music and sound effects.
-Puzzle Bobble has a very catchy music feature, which allows the player gets a better immersion in the game. 
+We will tell a little from the and sound effects.
+Puzzle Bobble has a very catchy music feature, which allows the player to get a better immersion in the game. 
 
 
 ##Introduction
