@@ -77,7 +77,7 @@ Then once you destroy some bubbles, if you drop other ones, you will receive an 
 
 ![Bobble dropped score](http://s23.postimg.org/es57mo3tn/Points_1.jpg)
 
-Notice that the score follows this formula:
+Notice that the score follows this equation:
 
 ![Points Bobbles Dropped formula](http://s29.postimg.org/p0vca98pz/formula1.jpg)
 
