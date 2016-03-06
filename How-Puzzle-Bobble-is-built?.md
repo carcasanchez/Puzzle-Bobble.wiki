@@ -34,7 +34,7 @@ The spheres are placed at the top of the screen. The player must destroy them sh
 
 If the player manages to eliminate a combination of spheres having other spheres connected only to them, these spheres will fall, and the player will get extra points. Spheres connected only to lateral walls will fall too.
 ![](http://s22.postimg.org/hfe9bx6f5/Caida.jpg)
-The danger zone is the bottom part of the screen, where the firing mechanism is, divided from the rest of the level with a line. If the spheres get into this area, the player loses the game.
+The danger zone is the bottom part of the screen, where the firing mechanism is, separated from the rest of the level with a line. If the spheres get into this area, the player loses the game.
 ![](http://s22.postimg.org/j4nt3d329/Game_Lost.jpg)
 The roof will eventually descend when the player reaches a number of shoots, making the game zone smaller, and approaching the bobbles to the danger zone. The number of shoots you can do until the roof goes down depends on the distance of the danger zone from the nearest bubble, not the level or time: as closer the bubble is, fewer shoots you can do until the roof descends. That number varies between nine and five.
 ![](http://s27.postimg.org/b2g57k12b/Pared.jpg)
