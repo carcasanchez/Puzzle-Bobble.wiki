@@ -9,30 +9,30 @@ Its characteristic colourful style, animations, sounds, its simple mechanics, th
 ![](https://i.ytimg.com/vi/k0rLMeoGcJk/maxresdefault.jpg)
 
 ##THE STAFF
-![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/FOTOS/Grupo.jpg)
+![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Photos_Images/Grupo.jpg)
 >We are a team full of very different personalities with unique features, and we are ready to face this challenge in the best way possible. Thanks to these differences, each of us can contribute our personal touch, covering our weaknesses and giving a greater wealth to the final result.
 
 
 
 [**Francisco Ruíz Giménez:**](https://github.com/ValencianoFran) Coder
 
-![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/FOTOS/FranC.jpg)
+![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Photos_Images/FranC.jpg)
 
 [**Carlos Cabreira Sánchez:**](https://github.com/carcasanchez) Management responsable
 
-![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/FOTOS/CarlosC.jpg)
+![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Photos_Images/CarlosC.jpg)
 
 [**Marc Latorre Freixes:**](https://github.com/marclafr) Coder
 
-![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/FOTOS/MarcC.jpg)
+![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Photos_Images/MarcC.jpg)
 
 [**Andreu Rojas Barrera:**](https://github.com/Jergar92) QA 
 
-![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/FOTOS/AndreuC.jpg)
+![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Photos_Images/AndreuC.jpg)
 
 [**Jordi Oña Rufí:**](https://github.com/jordior97) Art / Design
 
-![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/FOTOS/JordiC.jpg)
+![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Photos_Images/JordiC.jpg)
 
 ##INDEX
 ###1. [The Original Puzzle Bobble](https://github.com/carcasanchez/Puzzle-Bobble/wiki/The-original-Puzzle-Bobble)
