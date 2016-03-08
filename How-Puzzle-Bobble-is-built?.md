@@ -128,9 +128,10 @@ If we are 10 seconds without pressing any button, the game will introduce a shor
 
 ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Photos_Images/Screens/0030.png) ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Photos_Images/Screens/0031.png) ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Photos_Images/Screens/0032.png) ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Photos_Images/Screens/0033.png) ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Photos_Images/Screens/0034.png)
 
-We have selected the **Single Player Mode** and the game starts. We can see our score on the top of the screen. The level we are currently playing is shown at the bottom, and at the right side there is Bob saying us that we can press the 2P button to play the 2 players mode. We can see how much coins we have inserted at the bottom-right corner.
+After inserting a coin, we have to select wich mode we want to play. We have selected the **Single Player Mode** and the game starts. We can see our score on the top of the screen. The level we are currently playing is shown at the bottom, and at the right side there is Bob saying us that we can press the 2P button to play the 2 players mode. We can see how much coins we have inserted at the bottom-right corner.
 
-![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Photos_Images/Screens/0000.png)  
+![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Photos_Images/Screens/0037.png) ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Photos_Images/Screens/0000.png)  
+ 
 
 At the end of each level we can see the time we spent at it and the points we have earned.
 
