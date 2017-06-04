@@ -14,7 +14,7 @@ Its characteristic colourful style, animations, sounds, its simple mechanics, th
 
 
 
-[**Francisco Ruíz Giménez:**](https://github.com/ValencianoFran) Coder
+[**Francisco Ruíz Giménez:**](https://github.com/botttos) Coder
 
 ![](https://raw.githubusercontent.com/carcasanchez/Puzzle-Bobble/master/Photos_Images/FranC.jpg)
 
